@@ -25,12 +25,20 @@
       "href": "#estilos"
     },
     {
+      "text": "CATÁLOGO",
+      "href": "#catalogo"
+    },
+    {
       "text": "SERVIÇOS",
       "href": "#servicos"
     },
     {
       "text": "A BARBEARIA",
       "href": "#barbearia"
+    },
+    {
+      "text": "VÍDEOS",
+      "href": "#videos"
     },
     {
       "text": "CONTACTOS",
@@ -118,33 +126,39 @@
       "alt": "Cuidado de barba na Man Republic"
     }
   ],
-  "priceTitle": "ESCOLHE O TEU CUIDADO",
-  "priceNote": "Preços e disponibilidade por mensagem.",
+  "priceTitle": "OS PREÇOS EM DESTAQUE",
+  "priceNote": "Consulta todos os serviços e valores no catálogo abaixo.",
   "consult": "Consultar",
   "services": [
     {
       "title": "Corte de cabelo",
-      "text": "Um corte pensado para o teu estilo. Fala connosco sobre o resultado que procuras."
+      "text": "Um corte pensado para o teu estilo. Fala connosco sobre o resultado que procuras.",
+      "priceLabel": "12 €"
     },
     {
       "title": "Barba",
-      "text": "Cuidado, desenho e acabamento da barba. Combina os detalhes com o barbeiro."
+      "text": "Cuidado, desenho e acabamento da barba. Combina os detalhes com o barbeiro.",
+      "priceLabel": "10 €"
     },
     {
       "title": "Cabelo e barba",
-      "text": "Corte e barba na mesma visita. Consulta a duração e o valor antes de marcar."
+      "text": "Corte e barba na mesma visita. Consulta a duração e o valor antes de marcar.",
+      "priceLabel": "20 €"
     },
     {
       "title": "Pigmentação",
-      "text": "Pergunta pelas opções de pigmentação e pela adequação ao teu caso."
+      "text": "Pergunta pelas opções de pigmentação e pela adequação ao teu caso.",
+      "priceLabel": "10 €"
     },
     {
       "title": "Sobrancelhas",
-      "text": "Um acabamento que completa o visual. Consulta as opções no atendimento."
+      "text": "Um acabamento que completa o visual. Consulta as opções no atendimento.",
+      "priceLabel": "4 €"
     },
     {
       "title": "Madeixas",
-      "text": "Fala connosco sobre a mudança de visual que tens em mente."
+      "text": "Fala connosco sobre a mudança de visual que tens em mente.",
+      "priceLabel": "30 €"
     }
   ],
   "weekTitle": "A TUA PRÓXIMA VISITA",
@@ -233,5 +247,245 @@
   "credit": "Man Republic Barbearia · Braga",
   "previewNote": "Prévia de apresentação · a abertura combina imagens reais e fotografias ilustrativas.",
   "metaTitle": "Man Republic Barbearia | Corte e barba em Braga",
-  "metaDescription": "Corte de cabelo, barba e cuidado masculino no centro de Braga. Conhece a Man Republic Barbearia e marca a tua visita pelo WhatsApp."
+  "metaDescription": "Corte de cabelo, barba e cuidado masculino no centro de Braga. Conhece a Man Republic Barbearia e marca a tua visita pelo WhatsApp.",
+  "catalog": {
+    "title": "Serviços e preços",
+    "eyebrow": "CATÁLOGO MAN REPUBLIC",
+    "introduction": "Escolhe o cuidado que procuras e fala connosco para marcar. Fotografias dos nossos trabalhos e do atendimento.",
+    "bookingLabel": "MARCAR HORÁRIO",
+    "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21%20Gostaria%20de%20marcar%20um%20hor%C3%A1rio%20na%20Man%20Republic.",
+    "note": "Valores da tabela divulgada no destaque “Nossos preços”. A tabela identifica “soft opening”; confirma os valores e a disponibilidade ao marcar.",
+    "categories": [
+      {
+        "id": "cortes",
+        "title": "Cortes e estilo",
+        "image": "instagram-2.jpg",
+        "imageAlt": "Corte real publicado pela Man Republic",
+        "imageCaption": "Trabalhos e atendimento na Man Republic",
+        "items": [
+          {
+            "id": "corte",
+            "name": "Corte",
+            "description": "Corte de cabelo masculino.",
+            "priceLabel": "12 €",
+            "priceAmount": 12,
+            "currency": "EUR",
+            "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21+Gostaria+de+marcar%3A+Corte.+Podem+confirmar+o+valor+de+12+%E2%82%AC+e+os+hor%C3%A1rios+dispon%C3%ADveis%3F"
+          },
+          {
+            "id": "corte-60",
+            "name": "Corte (+60 anos)",
+            "description": "Valor da tabela para pessoas com mais de 60 anos.",
+            "priceLabel": "10 €",
+            "priceAmount": 10,
+            "currency": "EUR",
+            "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21+Gostaria+de+marcar%3A+Corte+%28%2B60+anos%29.+Podem+confirmar+o+valor+de+10+%E2%82%AC+e+os+hor%C3%A1rios+dispon%C3%ADveis%3F"
+          },
+          {
+            "id": "acabamento",
+            "name": "Acabamento de cabelo",
+            "description": "Acabamento para cuidar dos detalhes do corte.",
+            "priceLabel": "5 €",
+            "priceAmount": 5,
+            "currency": "EUR",
+            "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21+Gostaria+de+marcar%3A+Acabamento+de+cabelo.+Podem+confirmar+o+valor+de+5+%E2%82%AC+e+os+hor%C3%A1rios+dispon%C3%ADveis%3F"
+          },
+          {
+            "id": "lavar-secar",
+            "name": "Lavar e secar",
+            "description": "Lavagem e secagem do cabelo.",
+            "priceLabel": "5 €",
+            "priceAmount": 5,
+            "currency": "EUR",
+            "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21+Gostaria+de+marcar%3A+Lavar+e+secar.+Podem+confirmar+o+valor+de+5+%E2%82%AC+e+os+hor%C3%A1rios+dispon%C3%ADveis%3F"
+          },
+          {
+            "id": "madeixas",
+            "name": "Madeixas",
+            "description": "Madeixas para dar um novo detalhe à cor do cabelo.",
+            "priceLabel": "30 €",
+            "priceAmount": 30,
+            "currency": "EUR",
+            "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21+Gostaria+de+marcar%3A+Madeixas.+Podem+confirmar+o+valor+de+30+%E2%82%AC+e+os+hor%C3%A1rios+dispon%C3%ADveis%3F"
+          }
+        ]
+      },
+      {
+        "id": "barba",
+        "title": "Barba",
+        "image": "videos/man-republic-3.jpg",
+        "imageAlt": "Cuidado real da barba com navalha na Man Republic",
+        "imageCaption": "Trabalhos e atendimento na Man Republic",
+        "items": [
+          {
+            "id": "barba",
+            "name": "Barba",
+            "description": "Aparar e cuidar da barba.",
+            "priceLabel": "10 €",
+            "priceAmount": 10,
+            "currency": "EUR",
+            "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21+Gostaria+de+marcar%3A+Barba.+Podem+confirmar+o+valor+de+10+%E2%82%AC+e+os+hor%C3%A1rios+dispon%C3%ADveis%3F"
+          },
+          {
+            "id": "barba-navalha",
+            "name": "Barba navalha",
+            "description": "Serviço de barba com navalha.",
+            "priceLabel": "8 €",
+            "priceAmount": 8,
+            "currency": "EUR",
+            "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21+Gostaria+de+marcar%3A+Barba+navalha.+Podem+confirmar+o+valor+de+8+%E2%82%AC+e+os+hor%C3%A1rios+dispon%C3%ADveis%3F"
+          },
+          {
+            "id": "cabelo-barba",
+            "name": "Cabelo + barba",
+            "description": "Corte de cabelo e barba na mesma visita.",
+            "priceLabel": "20 €",
+            "priceAmount": 20,
+            "currency": "EUR",
+            "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21+Gostaria+de+marcar%3A+Cabelo+%2B+barba.+Podem+confirmar+o+valor+de+20+%E2%82%AC+e+os+hor%C3%A1rios+dispon%C3%ADveis%3F"
+          }
+        ]
+      },
+      {
+        "id": "tratamentos",
+        "title": "Tratamentos e detalhes",
+        "image": "hero-barbearia.jpg",
+        "imageAlt": "Detalhe de atendimento na Man Republic",
+        "imageCaption": "Trabalhos e atendimento na Man Republic",
+        "items": [
+          {
+            "id": "sobrancelha",
+            "name": "Sobrancelha",
+            "description": "Cuidado e acabamento das sobrancelhas.",
+            "priceLabel": "4 €",
+            "priceAmount": 4,
+            "currency": "EUR",
+            "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21+Gostaria+de+marcar%3A+Sobrancelha.+Podem+confirmar+o+valor+de+4+%E2%82%AC+e+os+hor%C3%A1rios+dispon%C3%ADveis%3F"
+          },
+          {
+            "id": "pigmentacao",
+            "name": "Pigmentação",
+            "description": "Pigmentação da barba ou do cabelo.",
+            "priceLabel": "10 €",
+            "priceAmount": 10,
+            "currency": "EUR",
+            "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21+Gostaria+de+marcar%3A+Pigmenta%C3%A7%C3%A3o.+Podem+confirmar+o+valor+de+10+%E2%82%AC+e+os+hor%C3%A1rios+dispon%C3%ADveis%3F"
+          },
+          {
+            "id": "hidratacao",
+            "name": "Hidratação capilar",
+            "description": "Hidratação para o cabelo.",
+            "priceLabel": "5 €",
+            "priceAmount": 5,
+            "currency": "EUR",
+            "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21+Gostaria+de+marcar%3A+Hidrata%C3%A7%C3%A3o+capilar.+Podem+confirmar+o+valor+de+5+%E2%82%AC+e+os+hor%C3%A1rios+dispon%C3%ADveis%3F"
+          },
+          {
+            "id": "esfoliacao",
+            "name": "Esfoliação facial",
+            "description": "Esfoliação da pele do rosto.",
+            "priceLabel": "7 €",
+            "priceAmount": 7,
+            "currency": "EUR",
+            "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21+Gostaria+de+marcar%3A+Esfolia%C3%A7%C3%A3o+facial.+Podem+confirmar+o+valor+de+7+%E2%82%AC+e+os+hor%C3%A1rios+dispon%C3%ADveis%3F"
+          },
+          {
+            "id": "mascara-black",
+            "name": "Máscara black",
+            "description": "Máscara black para o rosto.",
+            "priceLabel": "7 €",
+            "priceAmount": 7,
+            "currency": "EUR",
+            "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21+Gostaria+de+marcar%3A+M%C3%A1scara+black.+Podem+confirmar+o+valor+de+7+%E2%82%AC+e+os+hor%C3%A1rios+dispon%C3%ADveis%3F"
+          }
+        ]
+      },
+      {
+        "id": "depilacao",
+        "title": "Depilação a cera",
+        "image": "instagram-6.jpg",
+        "imageAlt": "Cliente na Man Republic, imagem do atendimento",
+        "imageCaption": "Trabalhos e atendimento na Man Republic",
+        "items": [
+          {
+            "id": "nariz-orelha",
+            "name": "Nariz ou orelha",
+            "description": "Depilação a cera do nariz ou da orelha.",
+            "priceLabel": "6 €",
+            "priceAmount": 6,
+            "currency": "EUR",
+            "bookingUrl": "https://wa.me/351934135159?text=Ol%C3%A1%21+Gostaria+de+marcar%3A+Nariz+ou+orelha.+Podem+confirmar+o+valor+de+6+%E2%82%AC+e+os+hor%C3%A1rios+dispon%C3%ADveis%3F"
+          }
+        ]
+      }
+    ]
+  },
+  "videos": {
+    "title": "Por dentro da Man Republic",
+    "eyebrow": "A BARBEARIA EM MOVIMENTO",
+    "introduction": "Cortes, cuidados e momentos do dia a dia. Vê os nossos vídeos e conhece melhor a Man Republic.",
+    "previousLabel": "Vídeos anteriores",
+    "nextLabel": "Próximos vídeos",
+    "originalLabel": "VER NO INSTAGRAM",
+    "note": "Escolhe um vídeo para reproduzir. O som só começa quando iniciares a reprodução.",
+    "fallback": "O teu navegador não consegue reproduzir este vídeo. Abre a publicação no Instagram.",
+    "items": [
+      {
+        "id": "reel-1",
+        "file": "man-republic-1.mp4",
+        "poster": "man-republic-1.jpg",
+        "title": "Conversa na cadeira",
+        "description": "Momentos de corte e conversa na barbearia.",
+        "durationLabel": "1:25",
+        "sourceUrl": "https://www.instagram.com/manrepublicbarbearia/reel/DgvcRi8NiX7/"
+      },
+      {
+        "id": "reel-3",
+        "file": "man-republic-3.mp4",
+        "poster": "man-republic-3.jpg",
+        "title": "Tempo para cuidar da barba",
+        "description": "Um momento de atendimento e cuidado da barba.",
+        "durationLabel": "0:11",
+        "sourceUrl": "https://www.instagram.com/manrepublicbarbearia/reel/DgxJtX0tFD2/"
+      },
+      {
+        "id": "reel-6",
+        "file": "man-republic-6.mp4",
+        "poster": "man-republic-6.jpg",
+        "title": "Um novo visual",
+        "description": "Um momento de corte e partilha na barbearia.",
+        "durationLabel": "0:29",
+        "sourceUrl": "https://www.instagram.com/manrepublicbarbearia/reel/Deuk7CtNb4S/"
+      },
+      {
+        "id": "reel-0",
+        "file": "man-republic-0.mp4",
+        "poster": "man-republic-0.jpg",
+        "title": "Uma visita à Man Republic",
+        "description": "Um momento partilhado na cadeira da barbearia.",
+        "durationLabel": "1:57",
+        "sourceUrl": "https://www.instagram.com/manrepublicbarbearia/reel/DcLwPfsNIKO/"
+      },
+      {
+        "id": "reel-5",
+        "file": "man-republic-5.mp4",
+        "poster": "man-republic-5.jpg",
+        "title": "Mais um momento na cadeira",
+        "description": "Um registo do dia a dia na Man Republic.",
+        "durationLabel": "0:05",
+        "sourceUrl": "https://www.instagram.com/manrepublicbarbearia/reel/DfIa4Nrt5TH/"
+      },
+      {
+        "id": "reel-4",
+        "file": "man-republic-4.mp4",
+        "poster": "man-republic-4.jpg",
+        "title": "O ambiente da barbearia",
+        "description": "Detalhes do espaço e da sua decoração.",
+        "durationLabel": "0:28",
+        "sourceUrl": "https://www.instagram.com/manrepublicbarbearia/reel/DfkcZEdtE3k/"
+      }
+    ],
+    "playLabel": "Reproduzir vídeo",
+    "errorLabel": "Não foi possível reproduzir. Vê a publicação original no Instagram."
+  }
 }

@@ -138,5 +138,227 @@
     "role": "own_business_media",
     "reference_match": false,
     "sha256": "78ad8312c3b98d81743420952962ea08068b1cd7925f1035b236fb5bb682985d"
+  },
+  {
+    "file": "videos/man-republic-0.mp4",
+    "role": "video",
+    "source_page": "https://www.instagram.com/manrepublicbarbearia/reel/DcLwPfsNIKO/",
+    "source_asset_id": "instagram-reel-0.mp4",
+    "duration": 116.766016,
+    "sha256": "b40489474c2b6f1a4b321cd437bd78fa8a08c63c8f5eaba7a698b139a3ac5f21",
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "sample_rate": null
+      },
+      {
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "width": null,
+        "height": null,
+        "sample_rate": "44100"
+      }
+    ],
+    "reference_match": false,
+    "publication": "user requested use of available real business Reels"
+  },
+  {
+    "file": "videos/man-republic-0.jpg",
+    "role": "video_poster",
+    "source_page": "https://www.instagram.com/manrepublicbarbearia/reel/DcLwPfsNIKO/",
+    "source_asset_id": "instagram-reel-0.mp4",
+    "duration": null,
+    "sha256": "8b5eb2e4f58a777cd37e40b4eb50737cfe6712f33a0062522f72cdf035161ee0",
+    "streams": null,
+    "reference_match": false,
+    "publication": "user requested use of available real business Reels"
+  },
+  {
+    "file": "videos/man-republic-1.mp4",
+    "role": "video",
+    "source_page": "https://www.instagram.com/manrepublicbarbearia/reel/DgvcRi8NiX7/",
+    "source_asset_id": "instagram-reel-1.mp4",
+    "duration": 85.1,
+    "sha256": "842baff1b4ecc494bc4f2658ee0d22224e5fe5c5e289f6016e7fe46ca61f8189",
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "sample_rate": null
+      },
+      {
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "width": null,
+        "height": null,
+        "sample_rate": "44100"
+      }
+    ],
+    "reference_match": false,
+    "publication": "user requested use of available real business Reels"
+  },
+  {
+    "file": "videos/man-republic-1.jpg",
+    "role": "video_poster",
+    "source_page": "https://www.instagram.com/manrepublicbarbearia/reel/DgvcRi8NiX7/",
+    "source_asset_id": "instagram-reel-1.mp4",
+    "duration": null,
+    "sha256": "72cdc1fd20c68c2d865eeebf6811d02dd21e274952cdaba121e9ad9c613a5a85",
+    "streams": null,
+    "reference_match": false,
+    "publication": "user requested use of available real business Reels"
+  },
+  {
+    "file": "videos/man-republic-3.mp4",
+    "role": "video",
+    "source_page": "https://www.instagram.com/manrepublicbarbearia/reel/DgxJtX0tFD2/",
+    "source_asset_id": "instagram-reel-3.mp4",
+    "duration": 10.6,
+    "sha256": "61d5c3634ecd2714631e22d72618bbdcd8bda1b232ba14db6d3608d19ef40902",
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "sample_rate": null
+      },
+      {
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "width": null,
+        "height": null,
+        "sample_rate": "44100"
+      }
+    ],
+    "reference_match": false,
+    "publication": "user requested use of available real business Reels"
+  },
+  {
+    "file": "videos/man-republic-3.jpg",
+    "role": "video_poster",
+    "source_page": "https://www.instagram.com/manrepublicbarbearia/reel/DgxJtX0tFD2/",
+    "source_asset_id": "instagram-reel-3.mp4",
+    "duration": null,
+    "sha256": "ba1b2d3608bad953721ac7a0900dfb77a742e26b66899611628fc159dcf61e7c",
+    "streams": null,
+    "reference_match": false,
+    "publication": "user requested use of available real business Reels"
+  },
+  {
+    "file": "videos/man-republic-4.mp4",
+    "role": "video",
+    "source_page": "https://www.instagram.com/manrepublicbarbearia/reel/DfkcZEdtE3k/",
+    "source_asset_id": "instagram-reel-4.mp4",
+    "duration": 28.066667,
+    "sha256": "3d7f02fc38173c7e5782242d9c691902e84fcf88d8ce4bad5ec48d272c453687",
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "sample_rate": null
+      },
+      {
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "width": null,
+        "height": null,
+        "sample_rate": "44100"
+      }
+    ],
+    "reference_match": false,
+    "publication": "user requested use of available real business Reels"
+  },
+  {
+    "file": "videos/man-republic-4.jpg",
+    "role": "video_poster",
+    "source_page": "https://www.instagram.com/manrepublicbarbearia/reel/DfkcZEdtE3k/",
+    "source_asset_id": "instagram-reel-4.mp4",
+    "duration": null,
+    "sha256": "b6814e1a2bde980b57f059c3f7ee54f3177a7d73cf15de127ce29e3a4bf636ff",
+    "streams": null,
+    "reference_match": false,
+    "publication": "user requested use of available real business Reels"
+  },
+  {
+    "file": "videos/man-republic-5.mp4",
+    "role": "video",
+    "source_page": "https://www.instagram.com/manrepublicbarbearia/reel/DfIa4Nrt5TH/",
+    "source_asset_id": "instagram-reel-5.mp4",
+    "duration": 4.529002,
+    "sha256": "6f03574cce61af6571cee6a3e87302375e5b444c335f7a0b58ebed91a9001210",
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "sample_rate": null
+      },
+      {
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "width": null,
+        "height": null,
+        "sample_rate": "44100"
+      }
+    ],
+    "reference_match": false,
+    "publication": "user requested use of available real business Reels"
+  },
+  {
+    "file": "videos/man-republic-5.jpg",
+    "role": "video_poster",
+    "source_page": "https://www.instagram.com/manrepublicbarbearia/reel/DfIa4Nrt5TH/",
+    "source_asset_id": "instagram-reel-5.mp4",
+    "duration": null,
+    "sha256": "1fb6156ce8295648bca88c1c46feabca3a4e44d789010cc60f3145fc5fa3f95f",
+    "streams": null,
+    "reference_match": false,
+    "publication": "user requested use of available real business Reels"
+  },
+  {
+    "file": "videos/man-republic-6.mp4",
+    "role": "video",
+    "source_page": "https://www.instagram.com/manrepublicbarbearia/reel/Deuk7CtNb4S/",
+    "source_asset_id": "instagram-reel-6.mp4",
+    "duration": 28.766667,
+    "sha256": "d720a25626a21967348fad34d9e56ce9687890850e9eb265cbca2c1da926398b",
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "sample_rate": null
+      },
+      {
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "width": null,
+        "height": null,
+        "sample_rate": "44100"
+      }
+    ],
+    "reference_match": false,
+    "publication": "user requested use of available real business Reels"
+  },
+  {
+    "file": "videos/man-republic-6.jpg",
+    "role": "video_poster",
+    "source_page": "https://www.instagram.com/manrepublicbarbearia/reel/Deuk7CtNb4S/",
+    "source_asset_id": "instagram-reel-6.mp4",
+    "duration": null,
+    "sha256": "a1e8a7f4b1c889b537282195ff107b44a4116778a238cf6666122bb3288dc61f",
+    "streams": null,
+    "reference_match": false,
+    "publication": "user requested use of available real business Reels"
   }
 ]

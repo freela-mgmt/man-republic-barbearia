@@ -1,3 +1,7 @@
+# Catalog and video extension
+
+User explicitly requests adding catalog and real videos to the measured homepage. Existing Cormorant/Montserrat and stone/gold tokens reused; no UI/UX reroll. Four static catalog panels preserve table category grouping with real photos, descriptions and exact EUR values. No decorative scroll reveal added. Video rail uses native horizontal scroll with snap and arrows, reduced-motion auto scrolling, native controls, manual playback, no audio/autoplay on entry, pause other videos/offscreen/hidden. Dynamic navigation disabled at rail boundaries. All text remains CMS JSON. No3D opportunity. Review browser for catalog readability, price integrity, video byte loading/audio and touch/keyboard controls.
+
 # User-requested carousel cadence update
 
 Hero now advances every3000ms, overriding the original12000ms interval. Caption entrance600ms after100ms, leaving more than2s for reading during each slide. Previous1.5s delay+1.5s animation would occupy the entire new interval. Pause/arrows/swipe, hidden-tab/viewport pause and reduced-motion suppression retained. Static CTA stays immediately available.

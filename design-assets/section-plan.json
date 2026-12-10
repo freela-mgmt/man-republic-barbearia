@@ -263,10 +263,21 @@
   "authority": "reference blueprint owns layout/motion; recipe owns content prompts only",
   "adaptations": "Use reference 600px photo slider instead of recipe fullscreen video; retain confirmed services and booking contact.",
   "catalog_extension": {
-    "source": "explicit user request",
+    "source": "explicit user request; readable Instagram price table provided manually",
     "component": "ServiceCatalog",
-    "layout": "photo-led3-column service cards,2 columns tablet,1 mobile; category/title/description/EUR price/WhatsApp booking",
-    "media": "appropriate real business images, never reference imagery",
-    "status": "prepared_not_published_until_prices_verified"
+    "layout": "four photo-led category panels,2 desktop columns/1 mobile;14 service rows with descriptions/EUR prices/item booking links",
+    "media": "real business photos illustrating work/attendance, not procedural claims for every variation",
+    "status": "implemented",
+    "source_catalog": "research/man-republic-barbearia/instagram-catalog.json"
+  },
+  "video_extension": {
+    "source": "explicit user request and reusable mandatory-video rule",
+    "component": "VideoSection",
+    "title": "Por dentro da Man Republic",
+    "layout": "horizontal portrait video rail with native controls,posters,descriptions,durations and original links",
+    "selected_videos": 6,
+    "scope_note": "seven candidate public post URLs included one photo; all6 validated video files selected",
+    "motion": "manual playback, one-at-a-time, pause offscreen/hidden; smooth rail only without reduced motion",
+    "status": "implemented"
   }
 }

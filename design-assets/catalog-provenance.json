@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "id": "instagram-service-prices",
+  "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+  "coverage": {
+    "status": "complete_for_supplied_table",
+    "items": 14,
+    "categories": 4,
+    "missing_prices": 0
+  },
+  "promotion_context": "soft opening; validity not specified",
+  "categories": [
+    {
+      "id": "cortes",
+      "name": "Cortes e estilo"
+    },
+    {
+      "id": "barba",
+      "name": "Barba"
+    },
+    {
+      "id": "tratamentos",
+      "name": "Tratamentos e detalhes"
+    },
+    {
+      "id": "depilacao",
+      "name": "Depilação a cera"
+    }
+  ],
+  "items": [
+    {
+      "id": "corte",
+      "type": "service",
+      "name": "Corte",
+      "description": "Corte de cabelo masculino.",
+      "description_kind": "editorial_faithful",
+      "category_id": "cortes",
+      "price_amount": 12,
+      "currency": "EUR",
+      "price_type": "fixed",
+      "conditions": "Tabela identificada como soft opening; vigência não informada.",
+      "source_asset_ids": [
+        "instagram-price-table"
+      ],
+      "source_ids": [
+        "instagram-price-table-user"
+      ],
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "image_asset_ids": [
+        "instagram-2.jpg"
+      ],
+      "age_condition": null
+    },
+    {
+      "id": "corte-60",
+      "type": "service",
+      "name": "Corte (+60 anos)",
+      "description": "Valor da tabela para pessoas com mais de 60 anos.",
+      "description_kind": "editorial_faithful",
+      "category_id": "cortes",
+      "price_amount": 10,
+      "currency": "EUR",
+      "price_type": "fixed",
+      "conditions": "Tabela identificada como soft opening; vigência não informada.",
+      "source_asset_ids": [
+        "instagram-price-table"
+      ],
+      "source_ids": [
+        "instagram-price-table-user"
+      ],
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "image_asset_ids": [
+        "instagram-2.jpg"
+      ],
+      "age_condition": "+60 anos"
+    },
+    {
+      "id": "acabamento",
+      "type": "service",
+      "name": "Acabamento de cabelo",
+      "description": "Acabamento para cuidar dos detalhes do corte.",
+      "description_kind": "editorial_faithful",
+      "category_id": "cortes",
+      "price_amount": 5,
+      "currency": "EUR",
+      "price_type": "fixed",
+      "conditions": "Tabela identificada como soft opening; vigência não informada.",
+      "source_asset_ids": [
+        "instagram-price-table"
+      ],
+      "source_ids": [
+        "instagram-price-table-user"
+      ],
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "image_asset_ids": [
+        "instagram-2.jpg"
+      ],
+      "age_condition": null
+    },
+    {
+      "id": "lavar-secar",
+      "type": "service",
+      "name": "Lavar e secar",
+      "description": "Lavagem e secagem do cabelo.",
+      "description_kind": "editorial_faithful",
+      "category_id": "cortes",
+      "price_amount": 5,
+      "currency": "EUR",
+      "price_type": "fixed",
+      "conditions": "Tabela identificada como soft opening; vigência não informada.",
+      "source_asset_ids": [
+        "instagram-price-table"
+      ],
+      "source_ids": [
+        "instagram-price-table-user"
+      ],
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "image_asset_ids": [
+        "instagram-2.jpg"
+      ],
+      "age_condition": null
+    },
+    {
+      "id": "madeixas",
+      "type": "service",
+      "name": "Madeixas",
+      "description": "Madeixas para dar um novo detalhe à cor do cabelo.",
+      "description_kind": "editorial_faithful",
+      "category_id": "cortes",
+      "price_amount": 30,
+      "currency": "EUR",
+      "price_type": "fixed",
+      "conditions": "Tabela identificada como soft opening; vigência não informada.",
+      "source_asset_ids": [
+        "instagram-price-table"
+      ],
+      "source_ids": [
+        "instagram-price-table-user"
+      ],
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "image_asset_ids": [
+        "instagram-2.jpg"
+      ],
+      "age_condition": null
+    },
+    {
+      "id": "barba",
+      "type": "service",
+      "name": "Barba",
+      "description": "Aparar e cuidar da barba.",
+      "description_kind": "editorial_faithful",
+      "category_id": "barba",
+      "price_amount": 10,
+      "currency": "EUR",
+      "price_type": "fixed",
+      "conditions": "Tabela identificada como soft opening; vigência não informada.",
+      "source_asset_ids": [
+        "instagram-price-table"
+      ],
+      "source_ids": [
+        "instagram-price-table-user"
+      ],
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "image_asset_ids": [
+        "reel-3-poster"
+      ],
+      "age_condition": null
+    },
+    {
+      "id": "barba-navalha",
+      "type": "service",
+      "name": "Barba navalha",
+      "description": "Serviço de barba com navalha.",
+      "description_kind": "editorial_faithful",
+      "category_id": "barba",
+      "price_amount": 8,
+      "currency": "EUR",
+      "price_type": "fixed",
+      "conditions": "Tabela identificada como soft opening; vigência não informada.",
+      "source_asset_ids": [
+        "instagram-price-table"
+      ],
+      "source_ids": [
+        "instagram-price-table-user"
+      ],
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "image_asset_ids": [
+        "reel-3-poster"
+      ],
+      "age_condition": null
+    },
+    {
+      "id": "cabelo-barba",
+      "type": "service",
+      "name": "Cabelo + barba",
+      "description": "Corte de cabelo e barba na mesma visita.",
+      "description_kind": "editorial_faithful",
+      "category_id": "barba",
+      "price_amount": 20,
+      "currency": "EUR",
+      "price_type": "fixed",
+      "conditions": "Tabela identificada como soft opening; vigência não informada.",
+      "source_asset_ids": [
+        "instagram-price-table"
+      ],
+      "source_ids": [
+        "instagram-price-table-user"
+      ],
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "image_asset_ids": [
+        "reel-3-poster"
+      ],
+      "age_condition": null
+    },
+    {
+      "id": "sobrancelha",
+      "type": "service",
+      "name": "Sobrancelha",
+      "description": "Cuidado e acabamento das sobrancelhas.",
+      "description_kind": "editorial_faithful",
+      "category_id": "tratamentos",
+      "price_amount": 4,
+      "currency": "EUR",
+      "price_type": "fixed",
+      "conditions": "Tabela identificada como soft opening; vigência não informada.",
+      "source_asset_ids": [
+        "instagram-price-table"
+      ],
+      "source_ids": [
+        "instagram-price-table-user"
+      ],
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "image_asset_ids": [
+        "hero-barbearia.jpg"
+      ],
+      "age_condition": null
+    },
+    {
+      "id": "pigmentacao",
+      "type": "service",
+      "name": "Pigmentação",
+      "description": "Pigmentação da barba ou do cabelo.",
+      "description_kind": "editorial_faithful",
+      "category_id": "tratamentos",
+      "price_amount": 10,
+      "currency": "EUR",
+      "price_type": "fixed",
+      "conditions": "Tabela identificada como soft opening; vigência não informada.",
+      "source_asset_ids": [
+        "instagram-price-table"
+      ],
+      "source_ids": [
+        "instagram-price-table-user"
+      ],
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "image_asset_ids": [
+        "hero-barbearia.jpg"
+      ],
+      "age_condition": null
+    },
+    {
+      "id": "hidratacao",
+      "type": "service",
+      "name": "Hidratação capilar",
+      "description": "Hidratação para o cabelo.",
+      "description_kind": "editorial_faithful",
+      "category_id": "tratamentos",
+      "price_amount": 5,
+      "currency": "EUR",
+      "price_type": "fixed",
+      "conditions": "Tabela identificada como soft opening; vigência não informada.",
+      "source_asset_ids": [
+        "instagram-price-table"
+      ],
+      "source_ids": [
+        "instagram-price-table-user"
+      ],
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "image_asset_ids": [
+        "hero-barbearia.jpg"
+      ],
+      "age_condition": null
+    },
+    {
+      "id": "esfoliacao",
+      "type": "service",
+      "name": "Esfoliação facial",
+      "description": "Esfoliação da pele do rosto.",
+      "description_kind": "editorial_faithful",
+      "category_id": "tratamentos",
+      "price_amount": 7,
+      "currency": "EUR",
+      "price_type": "fixed",
+      "conditions": "Tabela identificada como soft opening; vigência não informada.",
+      "source_asset_ids": [
+        "instagram-price-table"
+      ],
+      "source_ids": [
+        "instagram-price-table-user"
+      ],
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "image_asset_ids": [
+        "hero-barbearia.jpg"
+      ],
+      "age_condition": null
+    },
+    {
+      "id": "mascara-black",
+      "type": "service",
+      "name": "Máscara black",
+      "description": "Máscara black para o rosto.",
+      "description_kind": "editorial_faithful",
+      "category_id": "tratamentos",
+      "price_amount": 7,
+      "currency": "EUR",
+      "price_type": "fixed",
+      "conditions": "Tabela identificada como soft opening; vigência não informada.",
+      "source_asset_ids": [
+        "instagram-price-table"
+      ],
+      "source_ids": [
+        "instagram-price-table-user"
+      ],
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "image_asset_ids": [
+        "hero-barbearia.jpg"
+      ],
+      "age_condition": null
+    },
+    {
+      "id": "nariz-orelha",
+      "type": "service",
+      "name": "Nariz ou orelha",
+      "description": "Depilação a cera do nariz ou da orelha.",
+      "description_kind": "editorial_faithful",
+      "category_id": "depilacao",
+      "price_amount": 6,
+      "currency": "EUR",
+      "price_type": "fixed",
+      "conditions": "Tabela identificada como soft opening; vigência não informada.",
+      "source_asset_ids": [
+        "instagram-price-table"
+      ],
+      "source_ids": [
+        "instagram-price-table-user"
+      ],
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "image_asset_ids": [
+        "instagram-6.jpg"
+      ],
+      "age_condition": null
+    }
+  ],
+  "collection_method": "user-provided official Instagram table, visually verified",
+  "source_sha256": "ed098d3b78e176f032234d4f77c575c6e765631d3d24225bf7f7e3da99780791",
+  "source_assets": [
+    {
+      "id": "instagram-price-table",
+      "source_id": "instagram-price-table-user",
+      "source_url": "https://www.instagram.com/stories/highlights/18581310457058029/",
+      "sha256": "ed098d3b78e176f032234d4f77c575c6e765631d3d24225bf7f7e3da99780791",
+      "collection_method": "user_provided",
+      "raw_original": "kept in private local research; not included in deployment"
+    }
+  ]
+}

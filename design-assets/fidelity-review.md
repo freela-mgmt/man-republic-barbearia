@@ -1,3 +1,24 @@
+# Catalog and video extension verification
+
+Explicit user extensions preserve existing geometry while inserting the catalog after gallery/prices and the real-video section after the business story. Existing palette/type and3s hero remain unchanged. Catalog has14 source-matched EUR prices in4 categories, correct+60 condition and source soft-opening context. Real photos and own video frame reviewed at both viewports. Video rail keeps six9:16 players, manual controls and snapshots. No source reference media reused.
+
+| Before | After | Why |
+|---|---|---|
+| Price table only available as private Instagram screenshot | Structured14-item catalog and4 category panels | Makes actual services/prices usable and readable |
+| Downloaded video files never displayed |6 real Reels in contextual section | Implements user requirement and preserves real content |
+| Initial stream captures were video-only | Original public audio recovered and muxed | Ensures clips retain their original sound |
+| Small native play control only | Named64px play button with focus transfer to player | Clear touch and keyboard activation |
+| Generic attendance photo over beard category | Own shaving-video frame, lower crop | Makes media fit the displayed category |
+| All videos could otherwise play together | Pause other/offscreen/hidden players | Avoids overlapping audio and wasted data |
+
+Direct browser review: all14 prices match supplied source; both viewports have no overflow/broken images/page errors; video load remains zero before interaction.6 desktop and2 mobile plays observed. Reduced-motion rail checked;3s hero remains inherited from previous verified release. No automated suites/lint/Storybook enabled.
+
+## Earlier fidelity record
+
+# User-requested content extensions
+
+Catalog and video sections are explicit additions, not inferred source sections. Catalog after gallery/prices:4 photo category panels,14 items. Video rail after story:6 public business Reels with manual playback. Hero3s cadence and all existing structure/palette/type unchanged. Compare updated sections at1440×900 and390×844; source comparison remains relevant to preserved sections only.
+
 # Current media correction
 
 User superseded the previous reference-media authorization: no reference assets may be published, in any section. All four source hero photographs removed. Replacement: two actual Man Republic Fresha working photographs and two independently licensed Unsplash illustrations (John Karlo Mendoza and Ace Maxwell). Unsuitable narrow social/video frames and the portrait-by-Thom-Holmes candidate were rejected for crop/embedded captions. Banner now uses actual Man Republic working photo. Layout, copy hierarchy, colors, fonts and slider timing preserved; directional dark gradient provides caption contrast on the new photographs. Manifest records provenance, hashes and reference_match=false. Before captures: local research/review/published-desktop.png and published-mobile.png from previous release. After captures and all-slide review follow in correction evidence.

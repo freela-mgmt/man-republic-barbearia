@@ -4,11 +4,11 @@
   "sections": [
     {
       "title": "Scope and content",
-      "text": "Static Next.js export; all public copy in apps/web/content/pt-PT/site.json. No forms, database, Firebase or simulated booking. Real CTA opens verified business WhatsApp. Fresha currently does not accept online reservations."
+      "text": "Static Next.js export; all public copy in apps/web/content/pt-PT/site.json. No forms, database, Firebase or simulated booking. Real CTA opens verified business WhatsApp. Fresha currently does not accept online reservations. User supplied a readable official Instagram price table:14 service entries across4 categories now rendered in a photo-led catalog. Prices preserve EUR amounts and senior restriction; soft-opening context retained without assuming validity dates."
     },
     {
       "title": "Reference engineering",
-      "text": "Blueprint, complete measured DOM trees, motion specification, media slots and report are maintained in design-assets/reference-engineering. Gallery uses real public Instagram work and story uses Fresha working photos. Hero combines real business photos with independently licensed Unsplash illustrations; banner is a real working photo. No reference media is published. Unsupported source prices, discounts, partners, personnel and hours are replaced with factual content while retaining their layout roles."
+      "text": "Blueprint, complete measured DOM trees, motion specification, media slots and report are maintained in design-assets/reference-engineering. Gallery uses real public Instagram work and story uses Fresha working photos. Hero combines real business photos with independently licensed Unsplash illustrations; banner is a real working photo. No reference media is published. Unsupported source prices, discounts, partners, personnel and hours are replaced with factual content while retaining their layout roles. Explicit user extensions add the service catalog and six real Reels below the business story, preserving the rest of the original engineering."
     },
     {
       "title": "Configuration and factories",
@@ -27,8 +27,12 @@
       "text": "GitHub Pages under freela-mgmt/man-republic-barbearia with public authorized source and a combined web/docs artifact. No private research, user contact, .env, signed CDN URLs or outgoing-message receipts are published."
     },
     {
-      "title": "Hero cadence and pending service catalog",
-      "text": "User requested a3000ms hero interval. Caption entrance shortened to600ms after100ms so the new3s cadence leaves reading time; pause/swipe/reduced-motion remain. ServiceCatalog component prepared with photo, category, description, price and real booking URL. Catalog publication awaits a readable verified Instagram price table: public highlights require login and the cropped150px cover cannot safely establish the complete service/price list. No guessed prices or placeholder catalog is published."
+      "title": "Hero cadence, catalog and video section",
+      "text": "Hero advances every3000ms with600ms captions after100ms. ServiceCatalog now renders14 verified services in4 category panels with real business photos, descriptions, prices and item-specific WhatsApp links. Data transcribed visually from the user-supplied official Instagram table; source/asset roles and coverage recorded in local research/instagram-catalog.json and asset-manifest.json. VideoSection publishes six distinct complete Reels, optimized to at most540px width with recovered original audio, native controls, own posters and original post links. preload=none, no autoplay, one video playing at a time and pause offscreen/hidden. Seven candidate post URLs originally included one photo, leaving six validated videos. No new direct messages sent."
+    },
+    {
+      "title": "Asset classification and source coverage",
+      "text": "Catalog source classified as catalog_source with service_catalog/price_list roles, source asset IDs, EUR fixed prices, conditions and mapped category covers. User-provided screenshot was verified, not presented as an automated Instagram download. No reference-site media is reused. Raw capture and research stay local. Public videos and posters have a sanitized provenance manifest; original audio/video streams were verified separately and muxed into faststart MP4."
     }
   ]
 }
