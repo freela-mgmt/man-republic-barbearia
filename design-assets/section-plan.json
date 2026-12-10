@@ -261,5 +261,12 @@
     ]
   },
   "authority": "reference blueprint owns layout/motion; recipe owns content prompts only",
-  "adaptations": "Use reference 600px photo slider instead of recipe fullscreen video; retain confirmed services and booking contact."
+  "adaptations": "Use reference 600px photo slider instead of recipe fullscreen video; retain confirmed services and booking contact.",
+  "catalog_extension": {
+    "source": "explicit user request",
+    "component": "ServiceCatalog",
+    "layout": "photo-led3-column service cards,2 columns tablet,1 mobile; category/title/description/EUR price/WhatsApp booking",
+    "media": "appropriate real business images, never reference imagery",
+    "status": "prepared_not_published_until_prices_verified"
+  }
 }

@@ -7,3 +7,7 @@ Final corrected local mobile Lighthouse: {'performance': 76, 'accessibility': 10
 ## Distinct-media correction
 
 Replaced every published reference photograph, including all4 hero slides and banner. Local browser all-slide checks desktop/mobile show no broken images or overflow. Source asset hash exclusion plus provenance/visual comparison recorded in media-manifest and research/image-correction. Local mobile Lighthouse after image replacement75/100/100/66; CLS0, noindex preserved. Only subsequent crop/title-size fit correction, no new effect or integration.
+
+## User-requested3s carousel
+
+Direct desktop/mobile browser observations: active indices0/1/2/3 at0/3.2/6.4/9.6seconds. Pause held the active slide across the next interval; reduced motion also suppressed autoplay. No overflow. Build/export passed. Lighthouse mobile74/100/100/66; noindex retained. Evidence in local research/timer-review/review.json and recording. Requested price catalog remains unrendered pending readable source confirmation; no unverified amounts published.
