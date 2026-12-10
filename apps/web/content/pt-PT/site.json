@@ -487,5 +487,18 @@
     ],
     "playLabel": "Reproduzir vídeo",
     "errorLabel": "Não foi possível reproduzir. Vê a publicação original no Instagram."
+  },
+  "heroVideo": {
+    "file": "videos/hero-transformation.mp4",
+    "poster": "hero-transformation.jpg",
+    "eyebrow": "O teu próximo estilo começa aqui.",
+    "title": "Um novo corte.\nUma nova atitude.",
+    "description": "Corte, barba e cuidado no detalhe, na Man Republic Barbearia, em Braga.",
+    "label": "Filme criativo de transformação de visual",
+    "playLabel": "Reproduzir vídeo",
+    "pauseLabel": "Pausar vídeo",
+    "soundOnLabel": "Ativar som",
+    "soundOffLabel": "Desativar som",
+    "note": "Filme criativo gerado com IA."
   }
 }

@@ -37,6 +37,10 @@
     {
       "title": "First hero slide: Fabricio portrait",
       "text": "User supplied an Instagram screenshot and identified Fabricio as the owner. Extracted the photograph with image editing, removed application UI and retained the visible portrait. First slide now uses hero-fabricio.jpg with right-side copy; desktop portrait width capped1152px and mobile image offset below90px navigation keep face visible. Other slides and3s timer unchanged. Source screenshot remains private research."
+    },
+    {
+      "title": "User-supplied cinematic hero",
+      "text": "The existing homepage now opens with the user-supplied 10-second AI film, replacing the visible carousel. Original four-slide content and component remain available in source. A responsive 16:9 contain layout preserves both subjects, with adjacent desktop copy and stacked mobile copy below navigation. Optimized H.264/AAC faststart video, static poster, muted inline looping playback, explicit sound and play/pause controls. Reduced motion disables automatic playback; hidden tabs and offscreen media pause. No new version, route or message was created."
     }
   ]
 }
