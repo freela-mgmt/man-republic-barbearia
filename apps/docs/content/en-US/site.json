@@ -16,7 +16,7 @@
     },
     {
       "title": "Motion and accessibility",
-      "text": "Four-slide 12s hero,700ms horizontal movement,1.5s caption entrance, swipe/arrows/pause and viewport/hidden-tab pause. Reduced motion suppresses autoplay and caption movement. Accessible disclosures, native dialog lightbox, focus return, keyboard controls and mobile navigation. Services rail preserves five-cell recurring motion without suggesting unsupported brand affiliations."
+      "text": "Four-slide3s hero,700ms horizontal movement,600ms caption entrance after100ms, swipe/arrows/pause and viewport/hidden-tab pause. Reduced motion suppresses autoplay and caption movement. Accessible disclosures, native dialog lightbox, focus return, keyboard controls and mobile navigation. Services rail preserves five-cell recurring motion without suggesting unsupported brand affiliations."
     },
     {
       "title": "Verification",
