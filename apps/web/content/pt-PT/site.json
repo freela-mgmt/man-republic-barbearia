@@ -47,12 +47,12 @@
   ],
   "heroSlides": [
     {
-      "image": "hero-corte.jpg",
+      "image": "hero-fabricio.jpg",
       "eyebrow": "O teu estilo.",
       "accent": "O teu espaço.",
       "title": "BARBEARIA",
-      "side": "left",
-      "alt": "Fotografia ilustrativa de um corte masculino com pente e tesoura"
+      "side": "right",
+      "alt": "Fabrício, dono da Man Republic, a cumprimentar um cliente na barbearia"
     },
     {
       "image": "hero-atendimento.jpg",

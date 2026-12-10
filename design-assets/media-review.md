@@ -1,3 +1,7 @@
+# First hero portrait update
+
+User selected media/hero.jpeg and identified Fabricio as owner. Image editing removed Instagram interface from supplied screenshot; original screenshot retained locally. First slide uses new hero-fabricio.jpg, with copy on right. Portrait kept left on desktop in capped-width area with edge fade; mobile image starts below navigation so hair/face are not hidden by header. Reviewed and approved at1440×900,1920×1080 and390×844: full owner face/hair visible, text placed beside the portrait, no horizontal overflow. Captures in local research/fabricio-hero-review. Existing3s timer and other slides retained.
+
 # Current catalog and video media review
 
 User-requested additions reviewed at1440×900 DPR1 and390×844 DPR2. Catalog has4 photo panels and14 verified prices: haircut12,senior10,finishing5,wash/dry5,highlights30,beard10,razor8,hair+beard20,eyebrows4,pigmentation10,hydration5,exfoliation7,black mask7,nose/ear6 EUR. Hair cover shows a real finished cut; beard cover uses an actual own-video frame with lower subject crop to show shaving; treatment/waxing panels use labeled real attendance images rather than claiming procedure-specific proof. Phone UI screenshot remains private evidence; its data, not the app interface, is rendered. No art-reference asset is used.

@@ -33,6 +33,10 @@
     {
       "title": "Asset classification and source coverage",
       "text": "Catalog source classified as catalog_source with service_catalog/price_list roles, source asset IDs, EUR fixed prices, conditions and mapped category covers. User-provided screenshot was verified, not presented as an automated Instagram download. No reference-site media is reused. Raw capture and research stay local. Public videos and posters have a sanitized provenance manifest; original audio/video streams were verified separately and muxed into faststart MP4."
+    },
+    {
+      "title": "First hero slide: Fabricio portrait",
+      "text": "User supplied an Instagram screenshot and identified Fabricio as the owner. Extracted the photograph with image editing, removed application UI and retained the visible portrait. First slide now uses hero-fabricio.jpg with right-side copy; desktop portrait width capped1152px and mobile image offset below90px navigation keep face visible. Other slides and3s timer unchanged. Source screenshot remains private research."
     }
   ]
 }

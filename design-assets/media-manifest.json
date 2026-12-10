@@ -360,5 +360,16 @@
     "streams": null,
     "reference_match": false,
     "publication": "user requested use of available real business Reels"
+  },
+  {
+    "file": "hero-fabricio.jpg",
+    "source_asset": "research/man-republic-barbearia/media/hero.jpeg",
+    "source_page": "https://www.instagram.com/manrepublicbarbearia/",
+    "collection_method": "user_provided_screenshot",
+    "processing": "Imagegen edit to extract photograph/remove Instagram interface; portrait identity visually checked; JPEG optimized",
+    "role": "hero_first_slide_owner_portrait",
+    "identity_source": "user identified Fabricio as business owner",
+    "sha256": "8902651063a7084243a0e6680a680c73e3329a408e9e4d02b425151ea2a72de1",
+    "reference_match": false
   }
 ]
