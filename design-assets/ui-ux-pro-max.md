@@ -1,0 +1,3 @@
+# Binding visual direction
+
+Actual query: barbershop grooming premium; original return retained alongside. Colors and font families are UI/UX-owned: primary #1C1917,secondary #44403C,accent #A16207,background #FAFAF9,foreground #0C0A09,card #FFFFFF,muted #475569,border #D6D3D1. Cormorant headings; Montserrat body. All implemented through theme tokens and local fonts. Liquid Glass and storytelling layout suggestions are reference_owned and do not override the measured blueprint. Reference owns geometry, composition and motion. CTA gold was contrast-adjusted by the tool, not selected arbitrarily.

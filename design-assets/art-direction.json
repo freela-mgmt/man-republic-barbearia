@@ -1,0 +1,20 @@
+{
+  "id": "premiumcoding-barber",
+  "original_url": "https://barber.premiumcoding.com/",
+  "engineering": "references/premiumcoding-barber/engineering/blueprint.json",
+  "rules": [
+    "1180px centered content",
+    "600px hero / overlay nav",
+    "gallery and prices split",
+    "weekday circles",
+    "accordion and story split",
+    "review grid and photo banner",
+    "carousel rail / four cards / four-column footer"
+  ],
+  "color_typography_authority": "UI/UX Pro Max",
+  "business_exceptions": [
+    "No unsupported prices, hours, offers, staff, affiliations",
+    "Team geometry reused for four verified service specialties",
+    "Fresha online booking offline; use WhatsApp"
+  ]
+}

@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "media-n5",
+    "node_id": "n5",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-logo-white-2.png",
+    "local_file": "assets/barber-logo-white-2.png",
+    "original_dimensions": [
+      175,
+      47
+    ],
+    "rendered_desktop": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0,
+      "documentY": 0
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      0,
+      0
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n127",
+    "node_id": "n127",
+    "type": "raster_image",
+    "source": "http://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-logo-white-2.png",
+    "local_file": "assets/barber-logo-white-2.png",
+    "original_dimensions": [
+      175,
+      47
+    ],
+    "rendered_desktop": {
+      "x": 130,
+      "y": 58,
+      "width": 175,
+      "height": 47,
+      "top": 58,
+      "right": 305,
+      "bottom": 105,
+      "left": 130,
+      "documentY": 58
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      350,
+      94
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n344",
+    "node_id": "n344",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-2-for-1.png",
+    "local_file": "assets/barber-2-for-1.png",
+    "original_dimensions": [
+      311,
+      230
+    ],
+    "rendered_desktop": {
+      "x": 0,
+      "y": 637,
+      "width": 311,
+      "height": 230,
+      "top": 637,
+      "right": 311,
+      "bottom": 867,
+      "left": 0,
+      "documentY": 637
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      622,
+      460
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n387",
+    "node_id": "n387",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-gallery-1.jpg",
+    "local_file": "assets/barber-gallery-1.jpg",
+    "original_dimensions": [
+      800,
+      800
+    ],
+    "rendered_desktop": {
+      "x": 130,
+      "y": 773.203125,
+      "width": 124,
+      "height": 124,
+      "top": 773.203125,
+      "right": 254,
+      "bottom": 897.203125,
+      "left": 130,
+      "documentY": 773.203125
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      248,
+      248
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n390",
+    "node_id": "n390",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-gallery-2.jpg",
+    "local_file": "assets/barber-gallery-2.jpg",
+    "original_dimensions": [
+      800,
+      800
+    ],
+    "rendered_desktop": {
+      "x": 274,
+      "y": 773.203125,
+      "width": 124,
+      "height": 124,
+      "top": 773.203125,
+      "right": 398,
+      "bottom": 897.203125,
+      "left": 274,
+      "documentY": 773.203125
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      248,
+      248
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n393",
+    "node_id": "n393",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-gallery-3.jpg",
+    "local_file": "assets/barber-gallery-3.jpg",
+    "original_dimensions": [
+      800,
+      800
+    ],
+    "rendered_desktop": {
+      "x": 418,
+      "y": 773.203125,
+      "width": 124,
+      "height": 124,
+      "top": 773.203125,
+      "right": 542,
+      "bottom": 897.203125,
+      "left": 418,
+      "documentY": 773.203125
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      248,
+      248
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n396",
+    "node_id": "n396",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-gallery-4.jpg",
+    "local_file": "assets/barber-gallery-4.jpg",
+    "original_dimensions": [
+      800,
+      800
+    ],
+    "rendered_desktop": {
+      "x": 562,
+      "y": 773.203125,
+      "width": 124,
+      "height": 124,
+      "top": 773.203125,
+      "right": 686,
+      "bottom": 897.203125,
+      "left": 562,
+      "documentY": 773.203125
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      248,
+      248
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n399",
+    "node_id": "n399",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-gallery-5.jpg",
+    "local_file": "assets/barber-gallery-5.jpg",
+    "original_dimensions": [
+      800,
+      800
+    ],
+    "rendered_desktop": {
+      "x": 130,
+      "y": 917.203125,
+      "width": 124,
+      "height": 124,
+      "top": 917.203125,
+      "right": 254,
+      "bottom": 1041.203125,
+      "left": 130,
+      "documentY": 917.203125
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      248,
+      248
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n402",
+    "node_id": "n402",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-gallery-6.jpg",
+    "local_file": "assets/barber-gallery-6.jpg",
+    "original_dimensions": [
+      800,
+      800
+    ],
+    "rendered_desktop": {
+      "x": 274,
+      "y": 917.203125,
+      "width": 124,
+      "height": 124,
+      "top": 917.203125,
+      "right": 398,
+      "bottom": 1041.203125,
+      "left": 274,
+      "documentY": 917.203125
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      248,
+      248
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n405",
+    "node_id": "n405",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-gallery-7.jpg",
+    "local_file": "assets/barber-gallery-7.jpg",
+    "original_dimensions": [
+      800,
+      800
+    ],
+    "rendered_desktop": {
+      "x": 418,
+      "y": 917.203125,
+      "width": 124,
+      "height": 124,
+      "top": 917.203125,
+      "right": 542,
+      "bottom": 1041.203125,
+      "left": 418,
+      "documentY": 917.203125
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      248,
+      248
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n408",
+    "node_id": "n408",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-gallery-8.jpg",
+    "local_file": "assets/barber-gallery-8.jpg",
+    "original_dimensions": [
+      800,
+      800
+    ],
+    "rendered_desktop": {
+      "x": 562,
+      "y": 917.203125,
+      "width": 124,
+      "height": 124,
+      "top": 917.203125,
+      "right": 686,
+      "bottom": 1041.203125,
+      "left": 562,
+      "documentY": 917.203125
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      248,
+      248
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n617",
+    "node_id": "n617",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-small-image-1.jpg",
+    "local_file": "assets/barber-small-image-1.jpg",
+    "original_dimensions": [
+      380,
+      210
+    ],
+    "rendered_desktop": {
+      "x": 737.6875,
+      "y": 1681.40625,
+      "width": 380,
+      "height": 210,
+      "top": 1681.40625,
+      "right": 1117.6875,
+      "bottom": 1891.40625,
+      "left": 737.6875,
+      "documentY": 1681.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      760,
+      420
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n618",
+    "node_id": "n618",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-small-image-3.jpg",
+    "local_file": "assets/barber-small-image-3.jpg",
+    "original_dimensions": [
+      180,
+      210
+    ],
+    "rendered_desktop": {
+      "x": 1125.6875,
+      "y": 1681.40625,
+      "width": 180,
+      "height": 210,
+      "top": 1681.40625,
+      "right": 1305.6875,
+      "bottom": 1891.40625,
+      "left": 1125.6875,
+      "documentY": 1681.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      360,
+      420
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n646",
+    "node_id": "n646",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-team-4.jpg",
+    "local_file": "assets/barber-team-4.jpg",
+    "original_dimensions": [
+      300,
+      300
+    ],
+    "rendered_desktop": {
+      "x": 155,
+      "y": 2293.40625,
+      "width": 104,
+      "height": 104,
+      "top": 2293.40625,
+      "right": 259,
+      "bottom": 2397.40625,
+      "left": 155,
+      "documentY": 2293.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      208,
+      208
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n657",
+    "node_id": "n657",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-team-1.jpg",
+    "local_file": "assets/barber-team-1.jpg",
+    "original_dimensions": [
+      300,
+      300
+    ],
+    "rendered_desktop": {
+      "x": 155,
+      "y": 2467.40625,
+      "width": 104,
+      "height": 104,
+      "top": 2467.40625,
+      "right": 259,
+      "bottom": 2571.40625,
+      "left": 155,
+      "documentY": 2467.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      208,
+      208
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n672",
+    "node_id": "n672",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-team-2.jpg",
+    "local_file": "assets/barber-team-2.jpg",
+    "original_dimensions": [
+      300,
+      300
+    ],
+    "rendered_desktop": {
+      "x": 762.6875,
+      "y": 2293.40625,
+      "width": 104,
+      "height": 104,
+      "top": 2293.40625,
+      "right": 866.6875,
+      "bottom": 2397.40625,
+      "left": 762.6875,
+      "documentY": 2293.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      208,
+      208
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n683",
+    "node_id": "n683",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-team-5.jpg",
+    "local_file": "assets/barber-team-5.jpg",
+    "original_dimensions": [
+      300,
+      300
+    ],
+    "rendered_desktop": {
+      "x": 762.6875,
+      "y": 2467.40625,
+      "width": 104,
+      "height": 104,
+      "top": 2467.40625,
+      "right": 866.6875,
+      "bottom": 2571.40625,
+      "left": 762.6875,
+      "documentY": 2467.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      208,
+      208
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n705",
+    "node_id": "n705",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-2-for-1.png",
+    "local_file": "assets/barber-2-for-1.png",
+    "original_dimensions": [
+      311,
+      230
+    ],
+    "rendered_desktop": {
+      "x": 564.5,
+      "y": 2816.40625,
+      "width": 311,
+      "height": 230,
+      "top": 2816.40625,
+      "right": 875.5,
+      "bottom": 3046.40625,
+      "left": 564.5,
+      "documentY": 2816.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      622,
+      460
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n721",
+    "node_id": "n721",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": -1065,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": -840,
+      "bottom": 3331.40625,
+      "left": -1065,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n723",
+    "node_id": "n723",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": -826,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": -601,
+      "bottom": 3331.40625,
+      "left": -826,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n725",
+    "node_id": "n725",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": -587,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": -362,
+      "bottom": 3331.40625,
+      "left": -587,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n727",
+    "node_id": "n727",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": -348,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": -123,
+      "bottom": 3331.40625,
+      "left": -348,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n729",
+    "node_id": "n729",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": -109,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": 116,
+      "bottom": 3331.40625,
+      "left": -109,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n731",
+    "node_id": "n731",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": 130,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": 355,
+      "bottom": 3331.40625,
+      "left": 130,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n733",
+    "node_id": "n733",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": 369,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": 594,
+      "bottom": 3331.40625,
+      "left": 369,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n735",
+    "node_id": "n735",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": 608,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": 833,
+      "bottom": 3331.40625,
+      "left": 608,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n737",
+    "node_id": "n737",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": 847,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": 1072,
+      "bottom": 3331.40625,
+      "left": 847,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n739",
+    "node_id": "n739",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": 1086,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": 1311,
+      "bottom": 3331.40625,
+      "left": 1086,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n741",
+    "node_id": "n741",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": 1325,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": 1550,
+      "bottom": 3331.40625,
+      "left": 1325,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n743",
+    "node_id": "n743",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": 1564,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": 1789,
+      "bottom": 3331.40625,
+      "left": 1564,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n745",
+    "node_id": "n745",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": 1803,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": 2028,
+      "bottom": 3331.40625,
+      "left": 1803,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n747",
+    "node_id": "n747",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": 2042,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": 2267,
+      "bottom": 3331.40625,
+      "left": 2042,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n749",
+    "node_id": "n749",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": 2281,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": 2506,
+      "bottom": 3331.40625,
+      "left": 2281,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n751",
+    "node_id": "n751",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2015/02/barber-advertiser-logo-big-1.png",
+    "local_file": "assets/barber-advertiser-logo-big-1.png",
+    "original_dimensions": [
+      450,
+      264
+    ],
+    "rendered_desktop": {
+      "x": 2520,
+      "y": 3199.40625,
+      "width": 225,
+      "height": 132,
+      "top": 3199.40625,
+      "right": 2745,
+      "bottom": 3331.40625,
+      "left": 2520,
+      "documentY": 3199.40625
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      450,
+      264
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n778",
+    "node_id": "n778",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-team-1.jpg",
+    "local_file": "assets/barber-team-1.jpg",
+    "original_dimensions": [
+      300,
+      300
+    ],
+    "rendered_desktop": {
+      "x": 174.75,
+      "y": 3603.609375,
+      "width": 185.5,
+      "height": 185.5,
+      "top": 3603.609375,
+      "right": 360.25,
+      "bottom": 3789.109375,
+      "left": 174.75,
+      "documentY": 3603.609375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      371,
+      371
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n788",
+    "node_id": "n788",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-twitter-about.png",
+    "local_file": "assets/barber-twitter-about.png",
+    "original_dimensions": [
+      16,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 202.5,
+      "y": 4064.109375,
+      "width": 16,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 218.5,
+      "bottom": 4080.109375,
+      "left": 202.5,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      32,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n791",
+    "node_id": "n791",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-facebook-about.png",
+    "local_file": "assets/barber-facebook-about.png",
+    "original_dimensions": [
+      18,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 239.5,
+      "y": 4064.109375,
+      "width": 18,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 257.5,
+      "bottom": 4080.109375,
+      "left": 239.5,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      36,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n794",
+    "node_id": "n794",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-instagram-icon.png",
+    "local_file": "assets/barber-instagram-icon.png",
+    "original_dimensions": [
+      16,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 278.5,
+      "y": 4064.109375,
+      "width": 16,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 294.5,
+      "bottom": 4080.109375,
+      "left": 278.5,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      32,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n797",
+    "node_id": "n797",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/brixton-dribbble-about.png",
+    "local_file": "assets/brixton-dribbble-about.png",
+    "original_dimensions": [
+      18,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 315.5,
+      "y": 4064.109375,
+      "width": 18,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 333.5,
+      "bottom": 4080.109375,
+      "left": 315.5,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      36,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n803",
+    "node_id": "n803",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-team-2.jpg",
+    "local_file": "assets/barber-team-2.jpg",
+    "original_dimensions": [
+      300,
+      300
+    ],
+    "rendered_desktop": {
+      "x": 478.578125,
+      "y": 3603.609375,
+      "width": 185.5,
+      "height": 185.5,
+      "top": 3603.609375,
+      "right": 664.078125,
+      "bottom": 3789.109375,
+      "left": 478.578125,
+      "documentY": 3603.609375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      371,
+      371
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n813",
+    "node_id": "n813",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-twitter-about.png",
+    "local_file": "assets/barber-twitter-about.png",
+    "original_dimensions": [
+      16,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 506.328125,
+      "y": 4064.109375,
+      "width": 16,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 522.328125,
+      "bottom": 4080.109375,
+      "left": 506.328125,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      32,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n816",
+    "node_id": "n816",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-facebook-about.png",
+    "local_file": "assets/barber-facebook-about.png",
+    "original_dimensions": [
+      18,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 543.328125,
+      "y": 4064.109375,
+      "width": 18,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 561.328125,
+      "bottom": 4080.109375,
+      "left": 543.328125,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      36,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n819",
+    "node_id": "n819",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-instagram-icon.png",
+    "local_file": "assets/barber-instagram-icon.png",
+    "original_dimensions": [
+      16,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 582.328125,
+      "y": 4064.109375,
+      "width": 16,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 598.328125,
+      "bottom": 4080.109375,
+      "left": 582.328125,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      32,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n822",
+    "node_id": "n822",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/brixton-dribbble-about.png",
+    "local_file": "assets/brixton-dribbble-about.png",
+    "original_dimensions": [
+      18,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 619.328125,
+      "y": 4064.109375,
+      "width": 18,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 637.328125,
+      "bottom": 4080.109375,
+      "left": 619.328125,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      36,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n828",
+    "node_id": "n828",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-team-3.jpg",
+    "local_file": "assets/barber-team-3.jpg",
+    "original_dimensions": [
+      300,
+      300
+    ],
+    "rendered_desktop": {
+      "x": 782.40625,
+      "y": 3603.609375,
+      "width": 185.5,
+      "height": 185.5,
+      "top": 3603.609375,
+      "right": 967.90625,
+      "bottom": 3789.109375,
+      "left": 782.40625,
+      "documentY": 3603.609375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      371,
+      371
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n838",
+    "node_id": "n838",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-twitter-about.png",
+    "local_file": "assets/barber-twitter-about.png",
+    "original_dimensions": [
+      16,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 810.15625,
+      "y": 4064.109375,
+      "width": 16,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 826.15625,
+      "bottom": 4080.109375,
+      "left": 810.15625,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      32,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n841",
+    "node_id": "n841",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-facebook-about.png",
+    "local_file": "assets/barber-facebook-about.png",
+    "original_dimensions": [
+      18,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 847.15625,
+      "y": 4064.109375,
+      "width": 18,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 865.15625,
+      "bottom": 4080.109375,
+      "left": 847.15625,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      36,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n844",
+    "node_id": "n844",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-instagram-icon.png",
+    "local_file": "assets/barber-instagram-icon.png",
+    "original_dimensions": [
+      16,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 886.15625,
+      "y": 4064.109375,
+      "width": 16,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 902.15625,
+      "bottom": 4080.109375,
+      "left": 886.15625,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      32,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n847",
+    "node_id": "n847",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/brixton-dribbble-about.png",
+    "local_file": "assets/brixton-dribbble-about.png",
+    "original_dimensions": [
+      18,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 923.15625,
+      "y": 4064.109375,
+      "width": 18,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 941.15625,
+      "bottom": 4080.109375,
+      "left": 923.15625,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      36,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n853",
+    "node_id": "n853",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-team-4.jpg",
+    "local_file": "assets/barber-team-4.jpg",
+    "original_dimensions": [
+      300,
+      300
+    ],
+    "rendered_desktop": {
+      "x": 1086.234375,
+      "y": 3603.609375,
+      "width": 185.5,
+      "height": 185.5,
+      "top": 3603.609375,
+      "right": 1271.734375,
+      "bottom": 3789.109375,
+      "left": 1086.234375,
+      "documentY": 3603.609375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      371,
+      371
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n863",
+    "node_id": "n863",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-twitter-about.png",
+    "local_file": "assets/barber-twitter-about.png",
+    "original_dimensions": [
+      16,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 1113.984375,
+      "y": 4064.109375,
+      "width": 16,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 1129.984375,
+      "bottom": 4080.109375,
+      "left": 1113.984375,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      32,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n866",
+    "node_id": "n866",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-facebook-about.png",
+    "local_file": "assets/barber-facebook-about.png",
+    "original_dimensions": [
+      18,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 1150.984375,
+      "y": 4064.109375,
+      "width": 18,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 1168.984375,
+      "bottom": 4080.109375,
+      "left": 1150.984375,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      36,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n869",
+    "node_id": "n869",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-instagram-icon.png",
+    "local_file": "assets/barber-instagram-icon.png",
+    "original_dimensions": [
+      16,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 1189.984375,
+      "y": 4064.109375,
+      "width": 16,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 1205.984375,
+      "bottom": 4080.109375,
+      "left": 1189.984375,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      32,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n872",
+    "node_id": "n872",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/brixton-dribbble-about.png",
+    "local_file": "assets/brixton-dribbble-about.png",
+    "original_dimensions": [
+      18,
+      16
+    ],
+    "rendered_desktop": {
+      "x": 1226.984375,
+      "y": 4064.109375,
+      "width": 18,
+      "height": 16,
+      "top": 4064.109375,
+      "right": 1244.984375,
+      "bottom": 4080.109375,
+      "left": 1226.984375,
+      "documentY": 4064.109375
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      36,
+      32
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  },
+  {
+    "id": "media-n956",
+    "node_id": "n956",
+    "type": "raster_image",
+    "source": "https://barber.premiumcoding.com/wp-content/uploads/2013/12/barber-footer-icon.png",
+    "local_file": "assets/barber-footer-icon.png",
+    "original_dimensions": [
+      18,
+      17
+    ],
+    "rendered_desktop": {
+      "x": 711,
+      "y": 4670,
+      "width": 16,
+      "height": 15.109375,
+      "top": 4670,
+      "right": 727,
+      "bottom": 4685.109375,
+      "left": 711,
+      "documentY": 4670
+    },
+    "fit": "fill",
+    "recommended_dimensions": [
+      32,
+      30
+    ],
+    "resolution_method": "rendered CSS box times DPR 2; verify crop separately",
+    "quality": "sharp subject, no stretching",
+    "mobile": "preserve subject within measured mobile box",
+    "reduced_motion": "same still raster",
+    "business_status": "map to suitable own photos; reference hero permitted and labeled illustrative"
+  }
+]

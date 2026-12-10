@@ -1,0 +1,15 @@
+{
+  "basePath": "/man-republic-barbearia",
+  "siteUrl": "https://freela-mgmt.github.io",
+  "infra": {
+    "config": {
+      "provider": "json"
+    },
+    "cms": {
+      "provider": "json",
+      "json": {
+        "locale": "pt-PT"
+      }
+    }
+  }
+}

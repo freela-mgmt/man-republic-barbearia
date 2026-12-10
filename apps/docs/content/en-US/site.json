@@ -1,0 +1,30 @@
+{
+  "title": "Man Republic \u2014 Project documentation",
+  "description": "T0 static preview for a Braga barbershop, reproducing the measured PremiumCoding Barber homepage geometry with factual pt-PT content.",
+  "sections": [
+    {
+      "title": "Scope and content",
+      "text": "Static Next.js export; all public copy in apps/web/content/pt-PT/site.json. No forms, database, Firebase or simulated booking. Real CTA opens verified business WhatsApp. Fresha currently does not accept online reservations."
+    },
+    {
+      "title": "Reference engineering",
+      "text": "Blueprint, complete measured DOM trees, motion specification, media slots and report are maintained in design-assets/reference-engineering. Gallery uses real public Instagram work and story uses Fresha working photos. Wide reference photos are illustrative. Unsupported source prices, discounts, partners, personnel and hours are replaced with factual content while retaining their layout roles."
+    },
+    {
+      "title": "Configuration and factories",
+      "text": "CONFIG_PROVIDER=json|env defaults json; infra.config.provider=json, infra.cms.provider=json, infra.cms.json.locale=pt-PT; invalid registry keys fail fast. ContentFactory extends AbstractFactory and receives ConfigManager. Content is validated by Zod and obtained through the CMS port. basePath=/man-republic-barbearia; siteUrl=https://freela-mgmt.github.io."
+    },
+    {
+      "title": "Motion and accessibility",
+      "text": "Four-slide 12s hero,700ms horizontal movement,1.5s caption entrance, swipe/arrows/pause and viewport/hidden-tab pause. Reduced motion suppresses autoplay and caption movement. Accessible disclosures, native dialog lightbox, focus return, keyboard controls and mobile navigation. Services rail preserves five-cell recurring motion without suggesting unsupported brand affiliations."
+    },
+    {
+      "title": "Verification",
+      "text": "Build/export and direct desktop/mobile visual, navigation, image, motion and reduced-motion checks required. Lighthouse enabled. Automated tests, lint, coverage and Storybook are disabled by default. Preview noindex is preserved."
+    },
+    {
+      "title": "Publication",
+      "text": "GitHub Pages under freela-mgmt/man-republic-barbearia with public authorized source and a combined web/docs artifact. No private research, user contact, .env, signed CDN URLs or outgoing-message receipts are published."
+    }
+  ]
+}

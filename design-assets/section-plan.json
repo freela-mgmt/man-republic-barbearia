@@ -1,0 +1,265 @@
+{
+  "mode": "segment-catalog",
+  "source": "user standing default",
+  "segment": "barbearia",
+  "version": "v1",
+  "recipe": {
+    "id": "v1",
+    "name": "Experiência e estilo",
+    "strategy": "visual",
+    "objective": "Apresentação visual marcante; conduzir da oferta à descoberta e ao contato.",
+    "suggested_when": "Há mídia nítida e autorizada que representa bem a oferta; a primeira impressão visual ajuda a decisão.",
+    "main_cta": {
+      "label": "Agendar horário",
+      "target": "Vincular a um destino confirmado de agendamento, pedido, catálogo ou contato; nunca inventar uma URL."
+    },
+    "sections": [
+      {
+        "id": "hero",
+        "type": "hero",
+        "title": "Hero / abertura",
+        "requirement": "required",
+        "display_condition": "Manter a função da seção; usar conteúdo factual disponível e registrar lacunas.",
+        "purpose": "Criar uma hero que ocupe toda a primeira tela (100svh), de ponta a ponta, com vídeo de corte e acabamento reais, em uma tomada definida do trabalho. Navegação e texto sobre a mídia, sem moldura, margens laterais ou cantos arredondados. A proposta de barbearia e o CTA “Agendar horário” devem ser legíveis desde o primeiro render. Conferir assunto em foco, recorte real no desktop/celular e contraste localizado; não escurecer a cena inteira sem necessidade.",
+        "layout": "fullscreen-background-video",
+        "content_requirements": [
+          "proposta central confirmada",
+          "CTA com destino real",
+          "mídia adequada ao enquadramento e com origem/licença registrada"
+        ],
+        "composition_prompt": "Criar uma hero que ocupe toda a primeira tela (100svh), de ponta a ponta, com vídeo de corte e acabamento reais, em uma tomada definida do trabalho. Navegação e texto sobre a mídia, sem moldura, margens laterais ou cantos arredondados. A proposta de barbearia e o CTA “Agendar horário” devem ser legíveis desde o primeiro render. Conferir assunto em foco, recorte real no desktop/celular e contraste localizado; não escurecer a cena inteira sem necessidade.",
+        "motion": {
+          "pattern": "background-video",
+          "purpose": "Usar um trecho curto e silencioso em loop para apresentar cortes, barba e acabamento.",
+          "prompt": "Usar um trecho curto e silencioso em loop para apresentar cortes, barba e acabamento. Oferecer pausar/reproduzir e pausar fora da viewport; não atrelar o texto à duração do vídeo. Carregar vídeo apenas quando adequado ao dispositivo e à conexão.",
+          "tools": [
+            "Vídeo HTML nativo"
+          ],
+          "parameters": {
+            "duration_ms": 160,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": true,
+            "loop": true
+          },
+          "mobile": "Priorizar poster nítido no celular e em economia de dados; se houver vídeo móvel aprovado, fornecer versão leve e controle de pausa.",
+          "reduced_motion": "Usar poster estático correspondente ao vídeo, sem carregar reprodução automática."
+        },
+        "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar o vídeo requerido no briefing, buscar e baixar vídeo pertinente em bancos online como Pexels, Pixabay ou equivalente, verificando licença, nitidez, resolução e recorte desktop/celular. Não trocar vídeo por foto ou composição tipográfica apenas porque não veio no briefing. Identificar stock como ilustrativo e registrar a procedência; nunca representar um imóvel, produto, equipe ou trabalho específico com mídia de terceiros como se fosse real. Nunca substituir por animação SVG/CSS/canvas. Tentar outra fonte se necessário; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Poster e alternativa para movimento reduzido/conexão limitada continuam obrigatórios.",
+        "implementation_prompt": "Segmento: Barbearia. Seção: Hero / abertura. Criar uma hero que ocupe toda a primeira tela (100svh), de ponta a ponta, com vídeo de corte e acabamento reais, em uma tomada definida do trabalho. Navegação e texto sobre a mídia, sem moldura, margens laterais ou cantos arredondados. A proposta de barbearia e o CTA “Agendar horário” devem ser legíveis desde o primeiro render. Conferir assunto em foco, recorte real no desktop/celular e contraste localizado; não escurecer a cena inteira sem necessidade. Movimento: Usar um trecho curto e silencioso em loop para apresentar cortes, barba e acabamento. Oferecer pausar/reproduzir e pausar fora da viewport; não atrelar o texto à duração do vídeo. Carregar vídeo apenas quando adequado ao dispositivo e à conexão. Celular: Priorizar poster nítido no celular e em economia de dados; se houver vídeo móvel aprovado, fornecer versão leve e controle de pausa. Movimento reduzido: Usar poster estático correspondente ao vídeo, sem carregar reprodução automática. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar o vídeo requerido no briefing, buscar e baixar vídeo pertinente em bancos online como Pexels, Pixabay ou equivalente, verificando licença, nitidez, resolução e recorte desktop/celular. Não trocar vídeo por foto ou composição tipográfica apenas porque não veio no briefing. Identificar stock como ilustrativo e registrar a procedência; nunca representar um imóvel, produto, equipe ou trabalho específico com mídia de terceiros como se fosse real. Nunca substituir por animação SVG/CSS/canvas. Tentar outra fonte se necessário; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Poster e alternativa para movimento reduzido/conexão limitada continuam obrigatórios.",
+        "order": 1,
+        "review_id": "barbearia/v1/hero"
+      },
+      {
+        "id": "services",
+        "type": "services",
+        "title": "Serviços",
+        "requirement": "recommended",
+        "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+        "purpose": "Organizar a oferta de barbearia por tipos de corte, barba e combos, usando somente categorias confirmadas. Usar painéis com mídia pertinente e títulos curtos, conduzindo à oferta detalhada. Contexto do segmento: cortes, barba e acabamento.",
+        "layout": "visual-category-panels",
+        "content_requirements": [
+          "lista de serviços reais",
+          "descrições e limites do escopo",
+          "canal de consulta/agendamento"
+        ],
+        "composition_prompt": "Organizar a oferta de barbearia por tipos de corte, barba e combos, usando somente categorias confirmadas. Usar painéis com mídia pertinente e títulos curtos, conduzindo à oferta detalhada. Contexto do segmento: cortes, barba e acabamento.",
+        "motion": {
+          "pattern": "once-per-section-reveal",
+          "purpose": "Revelar o contêiner visual uma vez com opacidade e até 8px em 240ms; manter todos os links ativos.",
+          "prompt": "Revelar o contêiner visual uma vez com opacidade e até 8px em 240ms; manter todos os links ativos.",
+          "tools": [
+            "CSS / HTML nativo"
+          ],
+          "parameters": {
+            "duration_ms": 240,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+          "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem informações para detalhar categorias: apresentar somente as confirmadas e encaminhar dúvidas ao contato.",
+        "implementation_prompt": "Segmento: Barbearia. Seção: Serviços. Organizar a oferta de barbearia por tipos de corte, barba e combos, usando somente categorias confirmadas. Usar painéis com mídia pertinente e títulos curtos, conduzindo à oferta detalhada. Contexto do segmento: cortes, barba e acabamento. Movimento: Revelar o contêiner visual uma vez com opacidade e até 8px em 240ms; manter todos os links ativos. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem informações para detalhar categorias: apresentar somente as confirmadas e encaminhar dúvidas ao contato.",
+        "order": 2,
+        "review_id": "barbearia/v1/services"
+      },
+      {
+        "id": "gallery",
+        "type": "gallery",
+        "title": "Galeria",
+        "requirement": "conditional",
+        "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+        "purpose": "Mostrar registros reais de barbearia relacionados a cortes, barba e acabamento. Usar imagens amplas e alternância de escalas para dar espaço aos detalhes. Identificar stock, render e antes/depois quando usados; não atribuir produção de terceiros à empresa.",
+        "layout": "large-project-sequence",
+        "content_requirements": [
+          "imagens reais/permitidas",
+          "legendas e contexto",
+          "identificação de material ilustrativo"
+        ],
+        "composition_prompt": "Mostrar registros reais de barbearia relacionados a cortes, barba e acabamento. Usar imagens amplas e alternância de escalas para dar espaço aos detalhes. Identificar stock, render e antes/depois quando usados; não atribuir produção de terceiros à empresa.",
+        "motion": {
+          "pattern": "once-per-block-reveal",
+          "purpose": "Revelar uma vez cada bloco visual com até 8px de deslocamento e opacidade em 240ms.",
+          "prompt": "Revelar uma vez cada bloco visual com até 8px de deslocamento e opacidade em 240ms. Não animar a seção inteira e depois repetir a entrada nos filhos.",
+          "tools": [
+            "CSS / galeria nativa"
+          ],
+          "parameters": {
+            "duration_ms": 240,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Galeria em uma coluna ou trilho manual; preservar proporção e permitir ver a mídia sem corte crítico.",
+          "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Para espaços de mídia ilustrativa sem arquivo no briefing: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Para galeria, portfólio ou cases que exijam prova de trabalho real, não usar stock como prova de execução; manter somente registros reais autorizados e omitir alegações sem evidência.",
+        "implementation_prompt": "Segmento: Barbearia. Seção: Galeria. Mostrar registros reais de barbearia relacionados a cortes, barba e acabamento. Usar imagens amplas e alternância de escalas para dar espaço aos detalhes. Identificar stock, render e antes/depois quando usados; não atribuir produção de terceiros à empresa. Movimento: Revelar uma vez cada bloco visual com até 8px de deslocamento e opacidade em 240ms. Não animar a seção inteira e depois repetir a entrada nos filhos. Celular: Galeria em uma coluna ou trilho manual; preservar proporção e permitir ver a mídia sem corte crítico. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Para espaços de mídia ilustrativa sem arquivo no briefing: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Para galeria, portfólio ou cases que exijam prova de trabalho real, não usar stock como prova de execução; manter somente registros reais autorizados e omitir alegações sem evidência.",
+        "order": 3,
+        "review_id": "barbearia/v1/gallery"
+      },
+      {
+        "id": "team",
+        "type": "team",
+        "title": "Equipe",
+        "requirement": "conditional",
+        "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+        "purpose": "Apresentar equipe de barbearia em texto factual e retratos/imagens autorizados, relacionados a cortes, barba e acabamento. Trabalhar composição ampla com espaço para uma história curta e verificável. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+        "layout": "portrait-and-editorial-copy",
+        "content_requirements": [
+          "nomes e funções publicados",
+          "retratos autorizados",
+          "qualificações somente se verificadas"
+        ],
+        "composition_prompt": "Apresentar equipe de barbearia em texto factual e retratos/imagens autorizados, relacionados a cortes, barba e acabamento. Trabalhar composição ampla com espaço para uma história curta e verificável. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+        "motion": {
+          "pattern": "image-reveal",
+          "purpose": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+          "prompt": "Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos.",
+          "tools": [
+            "CSS / HTML nativo"
+          ],
+          "parameters": {
+            "duration_ms": 240,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+          "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+        "implementation_prompt": "Segmento: Barbearia. Seção: Equipe. Apresentar equipe de barbearia em texto factual e retratos/imagens autorizados, relacionados a cortes, barba e acabamento. Trabalhar composição ampla com espaço para uma história curta e verificável. Sem inventar história, formação, certificações, anos de atuação ou abordagem. Movimento: Revelar somente o bloco de imagem uma vez, com opacidade e deslocamento de até 8px em 240ms; texto e nomes ficam estáticos. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+        "order": 4,
+        "review_id": "barbearia/v1/team"
+      },
+      {
+        "id": "pricing",
+        "type": "pricing",
+        "title": "Preços, planos ou pacotes",
+        "requirement": "conditional",
+        "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+        "purpose": "Apresentar preços, planos ou pacotes publicados de barbearia em carrossel horizontal com cards de altura coerente. Cada card mostra preço, periodicidade quando aplicável, inclusões e ação. Para três ou mais opções, usar setas, posição atual e indicação de conteúdo seguinte; manter uma alternativa de comparação completa.",
+        "layout": "manual-pricing-carousel",
+        "content_requirements": [
+          "valores ou planos publicados e atuais",
+          "itens incluídos",
+          "condições e periodicidade"
+        ],
+        "composition_prompt": "Apresentar preços, planos ou pacotes publicados de barbearia em carrossel horizontal com cards de altura coerente. Cada card mostra preço, periodicidade quando aplicável, inclusões e ação. Para três ou mais opções, usar setas, posição atual e indicação de conteúdo seguinte; manter uma alternativa de comparação completa.",
+        "motion": {
+          "pattern": "manual-snap-carousel",
+          "purpose": "Construir carrossel dinâmico controlado por arraste, setas e teclado; usar scroll-snap e movimento curto até o card escolhido.",
+          "prompt": "Construir carrossel dinâmico controlado por arraste, setas e teclado; usar scroll-snap e movimento curto até o card escolhido. Não girar preços automaticamente nem esconder condições durante a leitura.",
+          "tools": [
+            "Scroll nativo + CSS scroll-snap"
+          ],
+          "parameters": {
+            "duration_ms": 240,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Um card principal com prévia do próximo; swipe sem bloquear rolagem vertical, alvos de 44px e opção de ver todos.",
+          "reduced_motion": "Manter arraste/rolagem nativos e saltar diretamente ao item nas ações de teclado; sem rolagem suave programática."
+        },
+        "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem preços públicos atuais: omitir a seção de preços e reforçar a consulta do serviço/produto no contato; não fabricar valores.",
+        "implementation_prompt": "Segmento: Barbearia. Seção: Preços, planos ou pacotes. Apresentar preços, planos ou pacotes publicados de barbearia em carrossel horizontal com cards de altura coerente. Cada card mostra preço, periodicidade quando aplicável, inclusões e ação. Para três ou mais opções, usar setas, posição atual e indicação de conteúdo seguinte; manter uma alternativa de comparação completa. Movimento: Construir carrossel dinâmico controlado por arraste, setas e teclado; usar scroll-snap e movimento curto até o card escolhido. Não girar preços automaticamente nem esconder condições durante a leitura. Celular: Um card principal com prévia do próximo; swipe sem bloquear rolagem vertical, alvos de 44px e opção de ver todos. Movimento reduzido: Manter arraste/rolagem nativos e saltar diretamente ao item nas ações de teclado; sem rolagem suave programática. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem preços públicos atuais: omitir a seção de preços e reforçar a consulta do serviço/produto no contato; não fabricar valores.",
+        "order": 5,
+        "review_id": "barbearia/v1/pricing"
+      },
+      {
+        "id": "proof",
+        "type": "proof",
+        "title": "Provas de confiança",
+        "requirement": "conditional",
+        "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+        "purpose": "Apresentar somente provas verificáveis de barbearia: avaliações com origem, depoimentos atribuídos ou credenciais reais. Não inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirmação.",
+        "layout": "manual-review-carousel",
+        "content_requirements": [
+          "avaliações/depoimentos com fonte e autorização quando necessária",
+          "data e origem de números divulgados"
+        ],
+        "composition_prompt": "Apresentar somente provas verificáveis de barbearia: avaliações com origem, depoimentos atribuídos ou credenciais reais. Não inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirmação.",
+        "motion": {
+          "pattern": "manual-testimonial-carousel",
+          "purpose": "Permitir avançar depoimentos manualmente com setas e swipe, sem autoplay.",
+          "prompt": "Permitir avançar depoimentos manualmente com setas e swipe, sem autoplay.",
+          "tools": [
+            "Scroll nativo + CSS"
+          ],
+          "parameters": {
+            "duration_ms": 240,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+          "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem prova pública confirmada: omitir, preservando espaço para fatos da oferta; nunca preencher com depoimentos fictícios.",
+        "implementation_prompt": "Segmento: Barbearia. Seção: Provas de confiança. Apresentar somente provas verificáveis de barbearia: avaliações com origem, depoimentos atribuídos ou credenciais reais. Não inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirmação. Movimento: Permitir avançar depoimentos manualmente com setas e swipe, sem autoplay. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem prova pública confirmada: omitir, preservando espaço para fatos da oferta; nunca preencher com depoimentos fictícios.",
+        "order": 6,
+        "review_id": "barbearia/v1/proof"
+      },
+      {
+        "id": "contact",
+        "type": "contact",
+        "title": "Contato e próximo passo",
+        "requirement": "required",
+        "display_condition": "Manter a função da seção; usar conteúdo factual disponível e registrar lacunas.",
+        "purpose": "Encerrar o percurso de barbearia com o CTA “Agendar horário”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+        "layout": "contact-action-panel",
+        "content_requirements": [
+          "canais comerciais publicados/validados",
+          "endereço e horários quando disponíveis",
+          "destino da ação principal"
+        ],
+        "composition_prompt": "Encerrar o percurso de barbearia com o CTA “Agendar horário”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+        "motion": {
+          "pattern": "button-press",
+          "purpose": "Dar feedback de pressão somente no botão acionado: scale .",
+          "prompt": "Dar feedback de pressão somente no botão acionado: scale .97 em 100ms, retorno em 160ms; sem loop, tremor ou pulsação para chamar atenção.",
+          "tools": [
+            "CSS / HTML nativo"
+          ],
+          "parameters": {
+            "duration_ms": 160,
+            "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+            "autoplay": false,
+            "loop": false
+          },
+          "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+          "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+        },
+        "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem canal confirmado: registrar pendência; não inventar destinatário ou formulário funcional.",
+        "implementation_prompt": "Segmento: Barbearia. Seção: Contato e próximo passo. Encerrar o percurso de barbearia com o CTA “Agendar horário”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso. Movimento: Dar feedback de pressão somente no botão acionado: scale .97 em 100ms, retorno em 160ms; sem loop, tremor ou pulsação para chamar atenção. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem canal confirmado: registrar pendência; não inventar destinatário ou formulário funcional.",
+        "order": 7,
+        "review_id": "barbearia/v1/contact"
+      }
+    ]
+  },
+  "authority": "reference blueprint owns layout/motion; recipe owns content prompts only",
+  "adaptations": "Use reference 600px photo slider instead of recipe fullscreen video; retain confirmed services and booking contact."
+}

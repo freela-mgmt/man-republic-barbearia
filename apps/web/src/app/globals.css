@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+ body { @apply m-0 bg-paper font-sans text-ink antialiased; }
+ html { @apply scroll-smooth motion-reduce:scroll-auto; }
+ ::selection { @apply bg-gold text-white; }
+ a,button,summary { @apply touch-manipulation; }
+ a:focus-visible,button:focus-visible,summary:focus-visible { @apply outline outline-2 outline-offset-4 outline-gold; }
+ summary::-webkit-details-marker { @apply hidden; }
+}

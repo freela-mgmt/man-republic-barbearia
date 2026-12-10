@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "id": "premiumcoding-barber",
+  "original_url": "https://barber.premiumcoding.com/",
+  "collected_on": "2026-12-10",
+  "pages": [
+    {
+      "id": "home",
+      "route": "/",
+      "section_ids": [
+        "header",
+        "hero",
+        "gallery-prices",
+        "hours",
+        "services-story",
+        "coupon",
+        "reviews",
+        "banner",
+        "partners",
+        "team",
+        "footer"
+      ],
+      "environment": {
+        "desktop": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "height": 4743,
+          "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"
+        },
+        "mobile": {
+          "viewport": [
+            390,
+            844
+          ],
+          "dpr": 2,
+          "height": 9617,
+          "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"
+        }
+      },
+      "content_width": 1180,
+      "scroll_root": "document",
+      "scope": "reference homepage, not linked blog/booking pages"
+    }
+  ],
+  "sections": [
+    {
+      "id": "header",
+      "page_id": "home",
+      "order": 0,
+      "purpose": "Contact strip and overlay navigation",
+      "root_node_ids": [
+        "n123"
+      ],
+      "bounds": {
+        "desktop": {
+          "y": 0,
+          "height": 127,
+          "method": "estimated_from_capture",
+          "note": "Exact node geometry remains in layout-tree.json"
+        }
+      },
+      "evidence_ids": [
+        "desktop-full",
+        "mobile-full"
+      ],
+      "states": [
+        "initial",
+        "scrolled"
+      ],
+      "coverage": "verified_layout"
+    },
+    {
+      "id": "hero",
+      "page_id": "home",
+      "order": 1,
+      "purpose": "Four-slide photographic hero",
+      "root_node_ids": [
+        "n319"
+      ],
+      "bounds": {
+        "desktop": {
+          "y": 37,
+          "height": 600,
+          "method": "estimated_from_capture",
+          "note": "Exact node geometry remains in layout-tree.json"
+        }
+      },
+      "evidence_ids": [
+        "desktop-full",
+        "mobile-full"
+      ],
+      "states": [
+        "initial",
+        "scrolled"
+      ],
+      "coverage": "verified_layout"
+    },
+    {
+      "id": "gallery-prices",
+      "page_id": "home",
+      "order": 2,
+      "purpose": "Eight square images and six-row prices",
+      "root_node_ids": [
+        "n372"
+      ],
+      "bounds": {
+        "desktop": {
+          "y": 637,
+          "height": 440,
+          "method": "estimated_from_capture",
+          "note": "Exact node geometry remains in layout-tree.json"
+        }
+      },
+      "evidence_ids": [
+        "desktop-full",
+        "mobile-full"
+      ],
+      "states": [
+        "initial",
+        "scrolled"
+      ],
+      "coverage": "verified_layout"
+    },
+    {
+      "id": "hours",
+      "page_id": "home",
+      "order": 3,
+      "purpose": "Seven circular weekday badges",
+      "root_node_ids": [
+        "n435"
+      ],
+      "bounds": {
+        "desktop": {
+          "y": 1077,
+          "height": 410,
+          "method": "estimated_from_capture",
+          "note": "Exact node geometry remains in layout-tree.json"
+        }
+      },
+      "evidence_ids": [
+        "desktop-full",
+        "mobile-full"
+      ],
+      "states": [
+        "initial",
+        "scrolled"
+      ],
+      "coverage": "verified_layout"
+    },
+    {
+      "id": "services-story",
+      "page_id": "home",
+      "order": 4,
+      "purpose": "Accordion left, story and asymmetric images right",
+      "root_node_ids": [
+        "n471"
+      ],
+      "bounds": {
+        "desktop": {
+          "y": 1487,
+          "height": 515,
+          "method": "estimated_from_capture",
+          "note": "Exact node geometry remains in layout-tree.json"
+        }
+      },
+      "evidence_ids": [
+        "desktop-full",
+        "mobile-full"
+      ],
+      "states": [
+        "initial",
+        "scrolled"
+      ],
+      "coverage": "verified_layout"
+    },
+    {
+      "id": "coupon",
+      "page_id": "home",
+      "order": 5,
+      "purpose": "Full-width promotional strip",
+      "root_node_ids": [
+        "n629"
+      ],
+      "bounds": {
+        "desktop": {
+          "y": 2002,
+          "height": 155,
+          "method": "estimated_from_capture",
+          "note": "Exact node geometry remains in layout-tree.json"
+        }
+      },
+      "evidence_ids": [
+        "desktop-full",
+        "mobile-full"
+      ],
+      "states": [
+        "initial",
+        "scrolled"
+      ],
+      "coverage": "verified_layout"
+    },
+    {
+      "id": "reviews",
+      "page_id": "home",
+      "order": 6,
+      "purpose": "Two by two testimonial grid",
+      "root_node_ids": [
+        "n627"
+      ],
+      "bounds": {
+        "desktop": {
+          "y": 2157,
+          "height": 488,
+          "method": "estimated_from_capture",
+          "note": "Exact node geometry remains in layout-tree.json"
+        }
+      },
+      "evidence_ids": [
+        "desktop-full",
+        "mobile-full"
+      ],
+      "states": [
+        "initial",
+        "scrolled"
+      ],
+      "coverage": "verified_layout"
+    },
+    {
+      "id": "banner",
+      "page_id": "home",
+      "order": 7,
+      "purpose": "Full-bleed parallax promotion",
+      "root_node_ids": [
+        "n693"
+      ],
+      "bounds": {
+        "desktop": {
+          "y": 2645,
+          "height": 470,
+          "method": "estimated_from_capture",
+          "note": "Exact node geometry remains in layout-tree.json"
+        }
+      },
+      "evidence_ids": [
+        "desktop-full",
+        "mobile-full"
+      ],
+      "states": [
+        "initial",
+        "scrolled"
+      ],
+      "coverage": "verified_layout"
+    },
+    {
+      "id": "partners",
+      "page_id": "home",
+      "order": 8,
+      "purpose": "Five-column looping logo strip",
+      "root_node_ids": [
+        "n708"
+      ],
+      "bounds": {
+        "desktop": {
+          "y": 3115,
+          "height": 200,
+          "method": "estimated_from_capture",
+          "note": "Exact node geometry remains in layout-tree.json"
+        }
+      },
+      "evidence_ids": [
+        "desktop-full",
+        "mobile-full"
+      ],
+      "states": [
+        "initial",
+        "scrolled"
+      ],
+      "coverage": "verified_layout"
+    },
+    {
+      "id": "team",
+      "page_id": "home",
+      "order": 9,
+      "purpose": "Four equal profile cards",
+      "root_node_ids": [
+        "n759"
+      ],
+      "bounds": {
+        "desktop": {
+          "y": 3315,
+          "height": 800,
+          "method": "estimated_from_capture",
+          "note": "Exact node geometry remains in layout-tree.json"
+        }
+      },
+      "evidence_ids": [
+        "desktop-full",
+        "mobile-full"
+      ],
+      "states": [
+        "initial",
+        "scrolled"
+      ],
+      "coverage": "verified_layout"
+    },
+    {
+      "id": "footer",
+      "page_id": "home",
+      "order": 10,
+      "purpose": "Four columns and bottom credits",
+      "root_node_ids": [
+        "n881"
+      ],
+      "bounds": {
+        "desktop": {
+          "y": 4115,
+          "height": 628,
+          "method": "estimated_from_capture",
+          "note": "Exact node geometry remains in layout-tree.json"
+        }
+      },
+      "evidence_ids": [
+        "desktop-full",
+        "mobile-full"
+      ],
+      "states": [
+        "initial",
+        "scrolled"
+      ],
+      "coverage": "verified_layout"
+    }
+  ],
+  "layout_tree": {
+    "path": "layout-tree.json"
+  },
+  "motion_spec": {
+    "path": "motion-spec.json"
+  },
+  "media_slots": {
+    "path": "media-slots.json"
+  },
+  "technology_findings": {
+    "scripts": [
+      "https://use.fontawesome.com/webfontloader/1.6.24/webfontloader.js",
+      "https://barber.premiumcoding.com/wp-includes/js/jquery/jquery.js?ver=1.12.4",
+      "https://barber.premiumcoding.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1",
+      "https://barber.premiumcoding.com/wp-content/plugins/page-builder-pmc/assets/js/rainyday.js?ver=1796925586",
+      "https://barber.premiumcoding.com/wp-content/plugins/page-builder-pmc/assets/js/circles.js?ver=4.6.29",
+      "https://barber.premiumcoding.com/wp-content/plugins/revslider/rs-plugin/js/jquery.themepunch.tools.min.js?ver=4.6.3",
+      "https://barber.premiumcoding.com/wp-content/plugins/revslider/rs-plugin/js/jquery.themepunch.revolution.min.js?ver=4.6.3",
+      "https://use.fontawesome.com/30ede005b9.js",
+      "https://barber.premiumcoding.com/wp-content/plugins/page-builder-pmc/assets/js/audio-player.js",
+      "https://barber.premiumcoding.com/wp-content/plugins/page-builder-pmc/assets/js/aqpb-view.js?ver=1796925586",
+      "https://barber.premiumcoding.com/wp-content/plugins/page-builder-pmc/assets/js/pmc_infinity.js?ver=1796925586",
+      "https://barber.premiumcoding.com/wp-includes/js/comment-reply.min.js?ver=4.6.29",
+      "https://barber.premiumcoding.com/wp-content/plugins/contact-form-7/includes/js/jquery.form.min.js?ver=3.51.0-2014.06.20",
+      "https://barber.premiumcoding.com/wp-content/plugins/contact-form-7/includes/js/scripts.js?ver=4.5.1",
+      "https://barber.premiumcoding.com/wp-includes/js/jquery/ui/core.min.js?ver=1.11.4",
+      "https://barber.premiumcoding.com/wp-includes/js/jquery/ui/widget.min.js?ver=1.11.4",
+      "https://barber.premiumcoding.com/wp-includes/js/jquery/ui/tabs.min.js?ver=1.11.4",
+      "https://barber.premiumcoding.com/wp-includes/js/jquery/ui/accordion.min.js?ver=1.11.4",
+      "https://barber.premiumcoding.com/wp-includes/js/jquery/ui/progressbar.min.js?ver=1.11.4",
+      "https://barber.premiumcoding.com/wp-content/themes/barber/js/jquery.fitvids.js?ver=1",
+      "https://barber.premiumcoding.com/wp-content/themes/barber/js/jquery.scrollTo.js?ver=1",
+      "https://barber.premiumcoding.com/wp-content/themes/barber/js/retina.min.js?ver=1",
+      "https://barber.premiumcoding.com/wp-content/themes/barber/js/jquery.parallax.js?ver=1",
+      "https://barber.premiumcoding.com/wp-content/themes/barber/js/custom.js?ver=1",
+      "https://barber.premiumcoding.com/wp-content/themes/barber/js/jquery.prettyPhoto.js?ver=1",
+      "https://barber.premiumcoding.com/wp-content/themes/barber/js/jquery.easing.1.3.js?ver=1",
+      "https://barber.premiumcoding.com/wp-content/themes/barber/js/jquery.cycle.all.min.js?ver=1",
+      "https://barber.premiumcoding.com/wp-content/themes/barber/js/gistfile_pmc.js?ver=1",
+      "https://barber.premiumcoding.com/wp-content/themes/barber/js/jquery.bxslider.js?ver=1",
+      "https://barber.premiumcoding.com/wp-includes/js/wp-embed.min.js?ver=4.6.29",
+      "https://barber.premiumcoding.com/wp-content/plugins/ez-schedule-manager/assets/js/jquery.scrollTo.min.js?ver=4.6.29",
+      "https://barber.premiumcoding.com/wp-content/plugins/ez-schedule-manager/assets/js/moment.locales.min.js?ver=4.6.29",
+      "https://barber.premiumcoding.com/wp-content/plugins/ez-schedule-manager/frontend.js?ver=2.2.0",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ],
+    "runtime": {
+      "jquery": "1.12.4",
+      "gsap": "undefined",
+      "revslider": "function"
+    },
+    "backend": "WordPress markers public; private booking backend uninspected"
+  },
+  "coverage": {
+    "desktop": "full homepage DOM and scroll captures, timed hero, accordion, gallery",
+    "mobile": "full homepage DOM/captures, reduced screenshot; menu interactions partial",
+    "gaps": [
+      "Exact parallax velocity and logo timer not measured",
+      "Linked blog/prices/team detail pages outside homepage scope",
+      "No source form submissions"
+    ]
+  },
+  "measurement_quality": {
+    "dom_geometry": "measured CSS px through boundingClientRect",
+    "section_ranges": "estimated from rendered full screenshot; exact DOM retained",
+    "motion": "inline timings measured from source; unknown timings explicitly null"
+  },
+  "fidelity_contract": {
+    "invariants": [
+      "1180px centered desktop content",
+      "overlay nav on 600px hero",
+      "gallery/prices split",
+      "seven weekday circles",
+      "accordion/story split",
+      "promotion strip",
+      "2x2 reviews",
+      "wide photo banner",
+      "horizontal five-cell strip",
+      "four-card grid",
+      "four-column footer"
+    ],
+    "freedoms": [
+      "UI/UX Pro Max colors and font families",
+      "factual business text and appropriate own media"
+    ],
+    "exceptions": [
+      "Unverified prices use Consultar",
+      "No invented discounts, partnerships, team members or opening hours",
+      "Team cards become four service specialties to retain layout without fictional personnel",
+      "Source mobile overlap corrected for usable touch targets",
+      "Reduced motion accessibility added"
+    ]
+  },
+  "replication_readiness": "ready",
+  "readiness_notes": "Homepage core geometry and behaviors implementable; noncritical library timings estimated and recorded"
+}

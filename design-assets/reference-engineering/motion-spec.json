@@ -1,0 +1,92 @@
+[
+  {
+    "id": "hero-slides",
+    "node_ids": [
+      "n325",
+      "n333",
+      "n342",
+      "n347"
+    ],
+    "effect": "slideleft, four slide loop with separately animated captions",
+    "mechanism": "Revolution Slider JS transforms",
+    "library": "Revolution Slider 4.6.3; jQuery 1.12.4",
+    "attribution": "confirmed script URL, runtime function and inline invocation",
+    "trigger": "load / 12000ms interval / arrows / horizontal swipe >=75px",
+    "duration_ms": 700,
+    "delay_ms": 12000,
+    "caption_duration_ms": [
+      1300,
+      1500
+    ],
+    "caption_delay_ms": [
+      1500,
+      1800
+    ],
+    "easing": "Back.easeOut",
+    "repeat": "infinite",
+    "mobile": "same slider scaled down; arrows hidden",
+    "reduced_motion": "source has no detected adaptation; implementation adds manual-only static initial state",
+    "evidence_ids": [
+      "desktop-html",
+      "temporal-states"
+    ]
+  },
+  {
+    "id": "accordion",
+    "node_ids": [],
+    "effect": "service panel expands and collapses",
+    "mechanism": "jQuery UI accordion and CSS height",
+    "library": "jQuery UI 1.11.4 present; custom theme binding inspected in HTML",
+    "duration_ms": null,
+    "measurement_quality": "duration estimated 300ms for implementation",
+    "trigger": "click heading",
+    "mobile": "same interaction stacked",
+    "reduced_motion": "instant panel",
+    "evidence_ids": [
+      "services-open"
+    ]
+  },
+  {
+    "id": "gallery",
+    "node_ids": [
+      "n387"
+    ],
+    "effect": "hover overlay and lightbox",
+    "mechanism": "prettyPhoto jQuery",
+    "duration_ms": null,
+    "trigger": "hover / click / Escape",
+    "mobile": "tap open",
+    "reduced_motion": "instant open",
+    "evidence_ids": [
+      "gallery-lightbox"
+    ]
+  },
+  {
+    "id": "banner-parallax",
+    "node_ids": [],
+    "effect": "background offset follows scroll",
+    "mechanism": "jquery.parallax.js loaded; fixed background CSS observed",
+    "attribution": "presence confirmed; exact velocity unknown",
+    "trigger": "scroll",
+    "duration_ms": null,
+    "mobile": "static crop",
+    "reduced_motion": "static",
+    "evidence_ids": [
+      "desktop-html"
+    ]
+  },
+  {
+    "id": "partner-carousel",
+    "node_ids": [],
+    "effect": "horizontal repeated logos",
+    "mechanism": "bxSlider loaded and cloned nodes in DOM",
+    "trigger": "timer",
+    "duration_ms": null,
+    "measurement_quality": "interval unknown; proposed 5000ms with 500ms translation",
+    "mobile": "fewer visible columns",
+    "reduced_motion": "static row",
+    "evidence_ids": [
+      "desktop-html"
+    ]
+  }
+]

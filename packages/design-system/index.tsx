@@ -1,0 +1,4 @@
+import type{ReactNode}from'react';
+export function Action({children,href,className=''}:{children:ReactNode;href:string;className?:string}){return <a href={href} className={`inline-flex min-h-12 items-center justify-center rounded-sm bg-gold px-7 py-3 text-center text-xs font-semibold tracking-wider text-white transition-colors duration-200 hover:bg-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold ${className}`}>{children}</a>}
+export function SectionTitle({children}:{children:ReactNode}){return <h2 className="relative mb-7 border-b border-line pb-2 font-display text-3xl font-semibold leading-tight after:absolute after:-bottom-px after:left-0 after:h-px after:w-8 after:bg-gold">{children}</h2>}
+export function Frame({children,id,className=''}:{children:ReactNode;id?:string;className?:string}){return <section id={id} className={`mx-auto max-w-site px-5 xl:px-0 ${className}`}>{children}</section>}

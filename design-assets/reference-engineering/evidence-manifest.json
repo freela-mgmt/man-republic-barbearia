@@ -1,0 +1,548 @@
+[
+  {
+    "id": "mobile-reduced",
+    "path": "evidence/mobile-reduced.png",
+    "sha256": "8c21f9561112675449be82da9a2c9a62c3bd38ad877b4a44e18f35843d2b1780",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-reduced"
+  },
+  {
+    "id": "desktop-top",
+    "path": "evidence/desktop-top.png",
+    "sha256": "dee0ce2f50b2edcc07f8d364ed63ce5f72f6161de98e55994f346610878dcc1d",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "desktop-top"
+  },
+  {
+    "id": "hero-time-5",
+    "path": "evidence/hero-time-5.png",
+    "sha256": "79fbcea23317d60799c4c1b66fbc73effdad85dcf082e28c32938d9ce55f5fdd",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "hero-time-5"
+  },
+  {
+    "id": "mobile-scroll-650",
+    "path": "evidence/mobile-scroll-650.png",
+    "sha256": "ac10eb272b9e5a572854ce25285a825b99f167560d553ec372ba9c2eca4dbf24",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-scroll-650"
+  },
+  {
+    "id": "hero-time-13",
+    "path": "evidence/hero-time-13.png",
+    "sha256": "6b2043f357d8abaa84615aed6201ef753d4ff00e3ac269c1b16327d7d026b883",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "hero-time-13"
+  },
+  {
+    "id": "gallery-lightbox",
+    "path": "evidence/gallery-lightbox.png",
+    "sha256": "aa83d07187af485b0d98536ea98fe5264d32d8d1d21774cd33fa441df8ecad1f",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "gallery-lightbox"
+  },
+  {
+    "id": "mobile-scroll-6500",
+    "path": "evidence/mobile-scroll-6500.png",
+    "sha256": "f49e487ec4fe569cbfca0faaf99dcbe173ab050b395d8ec7e6f6ee9d7297e819",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-scroll-6500"
+  },
+  {
+    "id": "mobile-scroll-8450",
+    "path": "evidence/mobile-scroll-8450.png",
+    "sha256": "4a5727232778ffcf6d50e076733529bfbea426086751c5a528ee99af51e488c5",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-scroll-8450"
+  },
+  {
+    "id": "mobile-scroll-1950",
+    "path": "evidence/mobile-scroll-1950.png",
+    "sha256": "824b956de09c5805cd563072bf029770f427bff41ca9e731c0e3c7cf59350958",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-scroll-1950"
+  },
+  {
+    "id": "firecrawl-home",
+    "path": "evidence/firecrawl-home.json",
+    "sha256": "712e7b13f50d7247cf8350c349567c2801b918be8cdaf095aa591bc6ee9226d2",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "firecrawl-home"
+  },
+  {
+    "id": "mobile-scroll-1300",
+    "path": "evidence/mobile-scroll-1300.png",
+    "sha256": "c799c18c414418be6dbbb3a2397d4fe1e9c08f025b2c5963027ad67f15fb5283",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-scroll-1300"
+  },
+  {
+    "id": "mobile-scroll-2600",
+    "path": "evidence/mobile-scroll-2600.png",
+    "sha256": "a8faec7cbedd483190caffcb69fc92f0f29fd2db9c7faacfb139a7a99bcb6ec0",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-scroll-2600"
+  },
+  {
+    "id": "desktop-scroll-3500",
+    "path": "evidence/desktop-scroll-3500.png",
+    "sha256": "627bd548728a9b2ea3aeca634e7c57e7d8158814073734b73168c5b1ab6019a7",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "desktop-scroll-3500"
+  },
+  {
+    "id": "mobile-scroll-5850",
+    "path": "evidence/mobile-scroll-5850.png",
+    "sha256": "6ec6af7bb33c1832dd6c3db9c5a3fadbfb05b6f3212f81b782f5c7af6aaf75a2",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-scroll-5850"
+  },
+  {
+    "id": "desktop-full",
+    "path": "evidence/desktop-full.png",
+    "sha256": "e0a59f300be5673ed4d6638b804527dbc4daa2f06c1f7e1b56ea265ee37638b2",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "desktop-full"
+  },
+  {
+    "id": "mobile-scroll-3900",
+    "path": "evidence/mobile-scroll-3900.png",
+    "sha256": "7b601adae157168cca260cb111da8c380054ed50ffdb53d9d399f00631b14895",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-scroll-3900"
+  },
+  {
+    "id": "services-open",
+    "path": "evidence/services-open.png",
+    "sha256": "b2855475262a4fec363ab5dd216731c6f9dfb712cb8b7f796052db86c8d2e8a6",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "services-open"
+  },
+  {
+    "id": "mobile-scroll-5200",
+    "path": "evidence/mobile-scroll-5200.png",
+    "sha256": "7933545eb69a04fc10d830d8667d7b08cac8c41c166a398615922b0b7b76bd96",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-scroll-5200"
+  },
+  {
+    "id": "hero-time-9",
+    "path": "evidence/hero-time-9.png",
+    "sha256": "ef5142bbd9f4acfc371b2f9efcaf9c4dc22a88f39f9cf3dead75045e0f1b4ec2",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "hero-time-9"
+  },
+  {
+    "id": "desktop-html",
+    "path": "evidence/desktop.html",
+    "sha256": "c3fcbda373d126a42121fdfbd27cd6f02cc4a07adb8f4453ccba8e119b0faaf2",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "desktop"
+  },
+  {
+    "id": "desktop-scroll-2800",
+    "path": "evidence/desktop-scroll-2800.png",
+    "sha256": "33df8f48a8aa3161f01c045924b4f72e08840b3fdd01f7ed293a1631fcfc280a",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "desktop-scroll-2800"
+  },
+  {
+    "id": "desktop-reduced",
+    "path": "evidence/desktop-reduced.png",
+    "sha256": "2cab94c85a5e480d324f73b0019e15ed8fe2f12279d02bc8512c61a57fc5c276",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "desktop-reduced"
+  },
+  {
+    "id": "desktop-scroll-2100",
+    "path": "evidence/desktop-scroll-2100.png",
+    "sha256": "2ba3ff0e58d58cff5355738a87335d13be06f87ec28275ee1f66b630c228e50e",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "desktop-scroll-2100"
+  },
+  {
+    "id": "mobile-scroll-7800",
+    "path": "evidence/mobile-scroll-7800.png",
+    "sha256": "ebc5c7c07e7841fc95e1af06c7db9534d961238a3724bd5a3d3db48b5970168b",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-scroll-7800"
+  },
+  {
+    "id": "mobile-scroll-4550",
+    "path": "evidence/mobile-scroll-4550.png",
+    "sha256": "844b0a8b1796b855692199135b24561fcae39aed2ec25af4483dec509fc83741",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-scroll-4550"
+  },
+  {
+    "id": "mobile-scroll-0",
+    "path": "evidence/mobile-scroll-0.png",
+    "sha256": "25515d0bf2c4a487c6c7a437a9200baefbfb49f05d6e8c1984e04fbaaf41c988",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-scroll-0"
+  },
+  {
+    "id": "mobile-html",
+    "path": "evidence/mobile.html",
+    "sha256": "49f6ca018ead7e7ae54b557d433e6e03dfda6c2f4af233f8c2010dc014131180",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile"
+  },
+  {
+    "id": "desktop-scroll-0",
+    "path": "evidence/desktop-scroll-0.png",
+    "sha256": "7c294470cafc4434f76c69c989ce78f0f9d82bd0f14ee6470c267bdf25bbb2e2",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "desktop-scroll-0"
+  },
+  {
+    "id": "mobile-scroll-3250",
+    "path": "evidence/mobile-scroll-3250.png",
+    "sha256": "6fec3e21b1b388b308c598c54b91cf8eab097679bc91f3e96a2f72c59e148ed2",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-scroll-3250"
+  },
+  {
+    "id": "temporal-states",
+    "path": "evidence/temporal-states.json",
+    "sha256": "3b7c18d3128235676668d0a0ce3207d85c09d2248d6080f384766b02998b15ac",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "temporal-states"
+  },
+  {
+    "id": "hero-time-1",
+    "path": "evidence/hero-time-1.png",
+    "sha256": "05e9edf8757f5117f9604d19a08361b04fdf39b03c9c22d7316ea8b11cf273a4",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "hero-time-1"
+  },
+  {
+    "id": "mobile-scroll-7150",
+    "path": "evidence/mobile-scroll-7150.png",
+    "sha256": "d9164899a0c467bdf6d4c6dbdac51ec3e91a60f985aa1bf39fe6a6d6022c491b",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-scroll-7150"
+  },
+  {
+    "id": "return-top",
+    "path": "evidence/return-top.png",
+    "sha256": "34f2c5d3843e094ce18c06e9141791da7e3073627245b36f1d14ff09293b0fb6",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "return-top"
+  },
+  {
+    "id": "mobile-top",
+    "path": "evidence/mobile-top.png",
+    "sha256": "6b88a4e33a7f7285cf09ad538771a0ca2cf3424568a3f1e6ede8fda7e13a63fa",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-top"
+  },
+  {
+    "id": "desktop-scroll-700",
+    "path": "evidence/desktop-scroll-700.png",
+    "sha256": "fa3e8a761fffa686d42a3bdff7c608d0f6cd90c45e5cb0fa450f2899d4de72ee",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "desktop-scroll-700"
+  },
+  {
+    "id": "desktop-scroll-1400",
+    "path": "evidence/desktop-scroll-1400.png",
+    "sha256": "09ca68d0319e1d54c618b03d0c621c76990dadf5de381dea30b30e1762241f22",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "desktop-scroll-1400"
+  },
+  {
+    "id": "mobile-full",
+    "path": "evidence/mobile-full.png",
+    "sha256": "e4fecbe53927a1f48c36b2df43f1757ab8dc64a97680ee7b13c4220f1da321a8",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-full"
+  },
+  {
+    "id": "desktop-dom",
+    "path": "evidence/desktop-dom.json",
+    "sha256": "3491ce57d86f072a08d0d196c71abb4429b806bcac7147104adefcaa3463ed8c",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "desktop-dom"
+  },
+  {
+    "id": "mobile-dom",
+    "path": "evidence/mobile-dom.json",
+    "sha256": "90892e749c3e6acdbca0def1ae497df78930bc14b724fa33ce2cc9bae0301fba",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "state": "mobile-dom"
+  },
+  {
+    "id": "page@50d6c8887f2db1c5838881800c06b370",
+    "path": "evidence/states-video/page@50d6c8887f2db1c5838881800c06b370.webm",
+    "sha256": "d273c26daf295f9b232be5da9e9c917abfbed3a437e522f89f2d4e3299598076",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "page@50d6c8887f2db1c5838881800c06b370"
+  },
+  {
+    "id": "page@0a7de1242a6c0e32bceb36a6c99bf426",
+    "path": "evidence/recordings/page@0a7de1242a6c0e32bceb36a6c99bf426.webm",
+    "sha256": "bb1510d315cc8c39d76428b4d09a81faf6bb961ead3891957acf432e27a77e17",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "page@0a7de1242a6c0e32bceb36a6c99bf426"
+  },
+  {
+    "id": "page@553d3b9b3e027af3f9534ec8b355f81c",
+    "path": "evidence/recordings/page@553d3b9b3e027af3f9534ec8b355f81c.webm",
+    "sha256": "9729ba8c57e282191880cc7bc845594b65ff5158327804374679b277f955fbe5",
+    "origin": "https://barber.premiumcoding.com/",
+    "method": "Playwright screenshot / DOM / local recording",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "state": "page@553d3b9b3e027af3f9534ec8b355f81c"
+  }
+]

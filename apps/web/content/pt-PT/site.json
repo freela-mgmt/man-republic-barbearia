@@ -1,0 +1,237 @@
+{
+  "name": "Man Republic Barbearia",
+  "brand": "MAN REPUBLIC",
+  "descriptor": "BARBEARIA · BRAGA",
+  "skip": "Saltar para o conteúdo",
+  "navLabel": "Navegação principal",
+  "primary": "MARCAR HORÁRIO",
+  "phone": "+351 934 135 159",
+  "phoneE164": "+351934135159",
+  "phoneUrl": "tel:+351934135159",
+  "whatsapp": "https://wa.me/351934135159?text=Ol%C3%A1%21%20Gostaria%20de%20marcar%20um%20hor%C3%A1rio%20na%20Man%20Republic.",
+  "address": "Largo Carlos Amarante, 9",
+  "city": "4700-308 Braga, Portugal",
+  "maps": "https://www.google.com/maps?cid=5889213164412452953",
+  "instagram": "https://www.instagram.com/manrepublicbarbearia/",
+  "facebook": "https://www.facebook.com/p/Man-Republic-Barbearia-100070282273522/",
+  "fresha": "https://www.fresha.com/a/man-republic-barbearia-braga-largo-carlos-amarante-9-hf6buz0p",
+  "nav": [
+    {
+      "text": "INÍCIO",
+      "href": "#inicio"
+    },
+    {
+      "text": "ESTILOS",
+      "href": "#estilos"
+    },
+    {
+      "text": "SERVIÇOS",
+      "href": "#servicos"
+    },
+    {
+      "text": "A BARBEARIA",
+      "href": "#barbearia"
+    },
+    {
+      "text": "CONTACTOS",
+      "href": "#contactos"
+    }
+  ],
+  "heroSlides": [
+    {
+      "image": "barber-slideshow-15.jpg",
+      "eyebrow": "O teu estilo.",
+      "accent": "O teu espaço.",
+      "title": "BARBEARIA",
+      "side": "left",
+      "alt": "Retrato ilustrativo de um homem com barba comprida"
+    },
+    {
+      "image": "barber-slideshow-7.jpg",
+      "eyebrow": "Corte e barba",
+      "accent": "à tua medida.",
+      "title": "EM BRAGA",
+      "side": "right",
+      "alt": "Fotografia ilustrativa de barbearia clássica"
+    },
+    {
+      "image": "barber-slideshow-16.jpg",
+      "eyebrow": "Tempo para ti.",
+      "accent": "Cuidado no detalhe.",
+      "title": "SEM PRESSA",
+      "side": "left",
+      "alt": "Fotografia ilustrativa de cuidados masculinos"
+    },
+    {
+      "image": "barber-slideshow-91.jpg",
+      "eyebrow": "Um novo corte.",
+      "accent": "A mesma atitude.",
+      "title": "O TEU ESTILO",
+      "side": "left",
+      "alt": "Fotografia ilustrativa de estilo masculino"
+    }
+  ],
+  "controls": {
+    "previous": "Slide anterior",
+    "next": "Slide seguinte",
+    "pause": "Pausar animação",
+    "play": "Reproduzir animação",
+    "close": "Fechar fotografia",
+    "menu": "Abrir navegação",
+    "gallery": "Ampliar fotografia",
+    "rail": "Pausar movimento dos serviços"
+  },
+  "heroNote": "Fotografias de inspiração. Trabalhos reais na galeria abaixo.",
+  "galleryTitle": "ESTILO MAN REPUBLIC",
+  "galleryNote": "Cortes e atendimento publicados no nosso Instagram.",
+  "gallery": [
+    {
+      "file": "instagram-2.jpg",
+      "alt": "Corte masculino com acabamento lateral"
+    },
+    {
+      "file": "instagram-3.jpg",
+      "alt": "Perfil de um corte realizado na Man Republic"
+    },
+    {
+      "file": "instagram-6.jpg",
+      "alt": "Cliente após atendimento de corte e barba"
+    },
+    {
+      "file": "instagram-8.jpg",
+      "alt": "Corte curto com textura e acabamento"
+    },
+    {
+      "file": "instagram-9.jpg",
+      "alt": "Penteado masculino visto de perfil"
+    },
+    {
+      "file": "instagram-10.jpg",
+      "alt": "Resultado de corte masculino"
+    },
+    {
+      "file": "instagram-12.jpg",
+      "alt": "Atendimento na cadeira da barbearia"
+    },
+    {
+      "file": "instagram-4.jpg",
+      "alt": "Cuidado de barba na Man Republic"
+    }
+  ],
+  "priceTitle": "ESCOLHE O TEU CUIDADO",
+  "priceNote": "Preços e disponibilidade por mensagem.",
+  "consult": "Consultar",
+  "services": [
+    {
+      "title": "Corte de cabelo",
+      "text": "Um corte pensado para o teu estilo. Fala connosco sobre o resultado que procuras."
+    },
+    {
+      "title": "Barba",
+      "text": "Cuidado, desenho e acabamento da barba. Combina os detalhes com o barbeiro."
+    },
+    {
+      "title": "Cabelo e barba",
+      "text": "Corte e barba na mesma visita. Consulta a duração e o valor antes de marcar."
+    },
+    {
+      "title": "Pigmentação",
+      "text": "Pergunta pelas opções de pigmentação e pela adequação ao teu caso."
+    },
+    {
+      "title": "Sobrancelhas",
+      "text": "Um acabamento que completa o visual. Consulta as opções no atendimento."
+    },
+    {
+      "title": "Madeixas",
+      "text": "Fala connosco sobre a mudança de visual que tens em mente."
+    }
+  ],
+  "weekTitle": "A TUA PRÓXIMA VISITA",
+  "weekDays": [
+    "SEG",
+    "TER",
+    "QUA",
+    "QUI",
+    "SEX",
+    "SÁB",
+    "DOM"
+  ],
+  "weekCaption": "Consultar",
+  "hoursNote": "Confirma o horário de atendimento e a disponibilidade antes da visita.",
+  "servicesTitle": "OS NOSSOS SERVIÇOS",
+  "storyTitle": "A NOSSA BARBEARIA",
+  "storyLead": "Cabelo, barba e atenção ao detalhe, no centro de Braga.",
+  "storyText": "Na Man Republic, o cuidado começa pela conversa sobre o teu estilo. Encontras-nos no Largo Carlos Amarante: um espaço para tratar do corte, acertar a barba e sair com o visual que procuras.",
+  "storyEnd": "Queres marcar ou saber mais sobre um serviço? Fala connosco diretamente.",
+  "storyImageAlt": [
+    "Atendimento real na Man Republic Barbearia",
+    "Detalhe do trabalho de barbearia na Man Republic"
+  ],
+  "bookingBand": "O PRÓXIMO CORTE COMEÇA AQUI.",
+  "bookingBandSmall": "Fala connosco e escolhe o teu horário.",
+  "reviewsTitle": "QUEM JÁ SE SENTOU NA NOSSA CADEIRA",
+  "reviewsSource": "Avaliações públicas no Fresha · 5,0 / 5 · 7 avaliações na consulta de 10/12/2026",
+  "reviews": [
+    {
+      "name": "Telmo Peixoto",
+      "quote": "Fabrício muito profissional e competente!! Irei voltar com toda a certeza!!"
+    },
+    {
+      "name": "Cristiano R.",
+      "quote": "pela atenção ao detalhe"
+    },
+    {
+      "name": "Olivier R.",
+      "quote": "Excelente serviço e simpatia!"
+    }
+  ],
+  "bannerEyebrow": "CABELO & BARBA",
+  "bannerTitle": "O detalhe faz\na diferença.",
+  "bannerText": "O teu próximo visual espera por ti, em Braga.",
+  "rail": [
+    "CORTE",
+    "BARBA",
+    "PIGMENTAÇÃO",
+    "SOBRANCELHAS",
+    "MADEIXAS"
+  ],
+  "specialtyKicker": "CUIDADO MASCULINO, AO TEU ESTILO",
+  "specialtyTitle": "UM ESPAÇO. VÁRIAS FORMAS DE CUIDAR.",
+  "specialties": [
+    {
+      "title": "CORTE",
+      "text": "Do habitual à mudança de visual. Conversa connosco sobre o corte que procuras.",
+      "image": "instagram-2.jpg"
+    },
+    {
+      "title": "BARBA",
+      "text": "Desenho e acabamento para dar forma ao teu estilo.",
+      "image": "instagram-4.jpg"
+    },
+    {
+      "title": "CABELO & BARBA",
+      "text": "Dois cuidados na mesma visita à barbearia.",
+      "image": "instagram-9.jpg"
+    },
+    {
+      "title": "COR & DETALHE",
+      "text": "Pigmentação, madeixas e sobrancelhas. Consulta as opções.",
+      "image": "instagram-8.jpg"
+    }
+  ],
+  "footerTitles": [
+    "MARCA A TUA VISITA",
+    "SERVIÇOS",
+    "ONDE ESTAMOS",
+    "FALA CONNOSCO"
+  ],
+  "footerIntro": "Um corte, a barba ou um novo visual. Envia-nos uma mensagem para combinar a tua visita.",
+  "directions": "COMO CHEGAR",
+  "hoursTitle": "HORÁRIOS",
+  "social": "Segue os nossos trabalhos",
+  "credit": "Man Republic Barbearia · Braga",
+  "previewNote": "Prévia de apresentação · fotografias ilustrativas na abertura e na faixa de destaque.",
+  "metaTitle": "Man Republic Barbearia | Corte e barba em Braga",
+  "metaDescription": "Corte de cabelo, barba e cuidado masculino no centro de Braga. Conhece a Man Republic Barbearia e marca a tua visita pelo WhatsApp."
+}
