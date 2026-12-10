@@ -1,3 +1,7 @@
+# Current asset rule
+
+User correction: original assets are analysis evidence only. Never publish the same reference media, including modified variants. Slot geometry and motion remain binding; use appropriate own or independently sourced assets. See current media-manifest.json and media-review.md. This overrides the historical asset recommendations below.
+
 # Man Republic reproduction plan
 
 T0 static Next export. Map header→Header, hero→HeroSlider, gallery-prices→GalleryPrices, hours→WeekStrip, services-story→ServicesStory, coupon→BookingBand, reviews→Reviews, banner→PhotoBanner, partners→ServiceRail, team→SpecialtyCards, footer→Footer. All text comes from pt-PT CMS. Preserve geometry and motion; apply Cormorant/Montserrat and the verified stone/gold UI/UX palette. Use own Instagram work in gallery and actual Fresha working photos in story. Reference wide hero and tools banner are illustrative images because own narrow social captures cannot satisfy the wide subject-right crop. No invented discounts; promotion becomes booking invitation. No partner brands: strip becomes actual service names. No unverified staff: same four-card geometry presents confirmed specialties. Fresha bookings are offline, so CTA uses validated business WhatsApp. Contact phone +351934135159 and address Largo Carlos Amarante9,Braga. Unpublished prices/hours are consultation copy, never source prices/hours. Private user WhatsApp recipient is excluded from public repository.

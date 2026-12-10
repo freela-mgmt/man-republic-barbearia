@@ -5,7 +5,8 @@
     "source_page": "https://www.instagram.com/manrepublicbarbearia/",
     "alt": "Video by Man Republic Barbearia on December 09, 2026. May be an image of one or more people, beard, hair and text.",
     "width": 360,
-    "height": 640
+    "height": 640,
+    "sha256": "f955981ad16f03557887efa8e37173fbc69ffff2a1397ed49f05bfdb23eac930"
   },
   {
     "file": "instagram-3.jpg",
@@ -13,7 +14,8 @@
     "source_page": "https://www.instagram.com/manrepublicbarbearia/",
     "alt": "Photo by Man Republic Barbearia on August 05, 2026.",
     "width": 482,
-    "height": 640
+    "height": 640,
+    "sha256": "908f639007280b21233adeb6f4ba8b810897750ded5164e4405ca06cce1e4cff"
   },
   {
     "file": "instagram-4.jpg",
@@ -21,7 +23,8 @@
     "source_page": "https://www.instagram.com/manrepublicbarbearia/",
     "alt": "Video by Man Republic Barbearia on December 10, 2026. May be an image of one or more people, beard, hair, shaver and text.",
     "width": 360,
-    "height": 640
+    "height": 640,
+    "sha256": "fcc659707093f68276d211c364d189c212922771cf117a66eff102654737423d"
   },
   {
     "file": "instagram-6.jpg",
@@ -29,7 +32,8 @@
     "source_page": "https://www.instagram.com/manrepublicbarbearia/",
     "alt": "Video by Man Republic Barbearia on October 30, 2026. May be an image of one or more people, beard, hair and text.",
     "width": 361,
-    "height": 640
+    "height": 640,
+    "sha256": "0d303f6d4b25c022dd774ee9a6f38ca30f8225e265ab20b3b4d503e7d8b4b59e"
   },
   {
     "file": "instagram-8.jpg",
@@ -37,7 +41,8 @@
     "source_page": "https://www.instagram.com/manrepublicbarbearia/",
     "alt": "Video by Man Republic Barbearia on October 08, 2026. May be an image of one or more people, hair and text.",
     "width": 360,
-    "height": 640
+    "height": 640,
+    "sha256": "609fdf0df5de57fa1b8cce130b57dce70c217025480baa5efa95532f658fef3c"
   },
   {
     "file": "instagram-9.jpg",
@@ -45,7 +50,8 @@
     "source_page": "https://www.instagram.com/manrepublicbarbearia/",
     "alt": "Video by Man Republic Barbearia on October 01, 2026. May be an image of one or more people, beard and hair.",
     "width": 360,
-    "height": 640
+    "height": 640,
+    "sha256": "7e7fa9c4547279da9e8bc8bb8f5e9ae6c70886845a51759c311da0da5f6562bc"
   },
   {
     "file": "instagram-10.jpg",
@@ -53,7 +59,8 @@
     "source_page": "https://www.instagram.com/manrepublicbarbearia/",
     "alt": "Video by Man Republic Barbearia on September 19, 2026. May be an image of one or more people and hair.",
     "width": 360,
-    "height": 640
+    "height": 640,
+    "sha256": "64f82fdce44d090c1cdda4ac18554ec9cc62c9485ec4360aeef80f28bdc8e4e1"
   },
   {
     "file": "instagram-12.jpg",
@@ -61,15 +68,17 @@
     "source_page": "https://www.instagram.com/manrepublicbarbearia/",
     "alt": "Video by Man Republic Barbearia on September 02, 2026.",
     "width": 361,
-    "height": 640
+    "height": 640,
+    "sha256": "9b6afff4b4c6f75eabe087359957b6c929bde69a6dd45eeb9ae3d03b2c912f85"
   },
   {
     "file": "fresha-1.jpg",
     "source": "fresha",
     "source_page": "https://www.fresha.com/a/man-republic-barbearia-braga-largo-carlos-amarante-9-hf6buz0p",
-    "alt": "Logotipo da Man Republic Barbearia em Braga, PT, destacando confian\u00e7a e estilo cl\u00e1ssico.",
+    "alt": "Logotipo da Man Republic Barbearia em Braga, PT, destacando confiança e estilo clássico.",
     "width": 909,
-    "height": 514
+    "height": 514,
+    "sha256": "b2a42e8f44f93ed1f8fb48fdf02f0b366adde92974d33c0bfa38571d2bfe5f98"
   },
   {
     "file": "fresha-2.jpg",
@@ -77,7 +86,8 @@
     "source_page": "https://www.fresha.com/a/man-republic-barbearia-braga-largo-carlos-amarante-9-hf6buz0p",
     "alt": "Ambiente moderno da Man Republic Barbearia em Braga, Braga, PT, destacando interior elegante.",
     "width": 442,
-    "height": 243
+    "height": 243,
+    "sha256": "bf76319ae83d52888d592fd3fe5a439a8ecd46577977a1e58cd23794f2cb53fd"
   },
   {
     "file": "fresha-3.jpg",
@@ -85,30 +95,48 @@
     "source_page": "https://www.fresha.com/a/man-republic-barbearia-braga-largo-carlos-amarante-9-hf6buz0p",
     "alt": "Profissional de barbearia atende cliente na Man Republic Barbearia, Braga, Braga, PT.",
     "width": 442,
-    "height": 243
+    "height": 243,
+    "sha256": "02b3646b0bf62e57d36cc529ebfc4706925ededee7c853f1ebd0e3d8aeb67890"
   },
   {
-    "file": "barber-slideshow-16.jpg",
-    "source_page": "https://barber.premiumcoding.com/",
-    "role": "illustrative",
-    "publication": "user authorized; attribution handled by user"
+    "file": "hero-corte.jpg",
+    "source_page": "https://unsplash.com/photos/idzUojjazCg",
+    "asset_url": "https://images.unsplash.com/photo-1520338661084-680395057c93?auto=format&fit=crop&fm=jpg&w=1920&q=85",
+    "author": "John Karlo Mendoza",
+    "license": "https://unsplash.com/license",
+    "type": "illustrative_stock",
+    "reference_match": false,
+    "sha256": "ce35b85f78bd0da874684d033dbafd3d20b7ebed95eab6f8e5c786bea39fc854"
   },
   {
-    "file": "barber-slideshow-7.jpg",
-    "source_page": "https://barber.premiumcoding.com/",
-    "role": "illustrative",
-    "publication": "user authorized; attribution handled by user"
+    "file": "hero-detalhe.jpg",
+    "source_page": "https://unsplash.com/photos/alPVAV3zMMI",
+    "asset_url": "https://images.unsplash.com/photo-1717089256239-dc2ed4d9dfc6?auto=format&fit=crop&fm=jpg&w=1920&q=85",
+    "author": "Ace Maxwell",
+    "license": "https://unsplash.com/license",
+    "type": "illustrative_stock",
+    "reference_match": false,
+    "sha256": "0bc0e127cd2abda69c5ddb308ca8de4ff3d8ccfbd21c7051be5927556271a312"
   },
   {
-    "file": "barber-slideshow-91.jpg",
-    "source_page": "https://barber.premiumcoding.com/",
-    "role": "illustrative",
-    "publication": "user authorized; attribution handled by user"
+    "file": "hero-atendimento.jpg",
+    "source_page": "https://www.fresha.com/a/man-republic-barbearia-braga-largo-carlos-amarante-9-hf6buz0p",
+    "role": "own_business_media",
+    "reference_match": false,
+    "sha256": "df7a58964a3d0b987e97c0472f1de741d6a453f7c11ab8dd551a9641d12aa93b"
   },
   {
-    "file": "barber-slideshow-15.jpg",
-    "source_page": "https://barber.premiumcoding.com/",
-    "role": "illustrative",
-    "publication": "user authorized; attribution handled by user"
+    "file": "hero-barbearia.jpg",
+    "source_page": "https://www.fresha.com/a/man-republic-barbearia-braga-largo-carlos-amarante-9-hf6buz0p",
+    "role": "own_business_media",
+    "reference_match": false,
+    "sha256": "78ad8312c3b98d81743420952962ea08068b1cd7925f1035b236fb5bb682985d"
+  },
+  {
+    "file": "banner.jpg",
+    "source_page": "https://www.fresha.com/a/man-republic-barbearia-braga-largo-carlos-amarante-9-hf6buz0p",
+    "role": "own_business_media",
+    "reference_match": false,
+    "sha256": "78ad8312c3b98d81743420952962ea08068b1cd7925f1035b236fb5bb682985d"
   }
 ]

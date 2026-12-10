@@ -2,7 +2,7 @@
 
 Static pt-PT preview: https://freela-mgmt.github.io/man-republic-barbearia/
 
-Reference: https://barber.premiumcoding.com/. Full homepage engineering precedes implementation; evidence is local to the workspace catalog. Public snapshot documents the contract. UI/UX Pro Max selects Cormorant/Montserrat and stone/gold tokens. Actual business media replace source gallery/story photos; source hero/banner remain clearly illustrative. The user authorized reference media publication and will handle attribution.
+Reference: https://barber.premiumcoding.com/. Full homepage engineering precedes implementation; evidence is local to the workspace catalog. Public snapshot documents the contract. UI/UX Pro Max selects Cormorant/Montserrat and stone/gold tokens. Actual business media replace source gallery/story photos; Hero now combines real Man Republic imagery with independently sourced illustrative Unsplash photographs; banner uses real business imagery. No reference images are used. The earlier reference-media authorization was superseded by the user.
 
 ## Development
 

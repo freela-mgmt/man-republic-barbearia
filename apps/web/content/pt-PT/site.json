@@ -39,36 +39,36 @@
   ],
   "heroSlides": [
     {
-      "image": "barber-slideshow-15.jpg",
+      "image": "hero-corte.jpg",
       "eyebrow": "O teu estilo.",
       "accent": "O teu espaço.",
       "title": "BARBEARIA",
       "side": "left",
-      "alt": "Retrato ilustrativo de um homem com barba comprida"
+      "alt": "Fotografia ilustrativa de um corte masculino com pente e tesoura"
     },
     {
-      "image": "barber-slideshow-7.jpg",
+      "image": "hero-atendimento.jpg",
       "eyebrow": "Corte e barba",
       "accent": "à tua medida.",
       "title": "EM BRAGA",
       "side": "right",
-      "alt": "Fotografia ilustrativa de barbearia clássica"
+      "alt": "Atendimento real na Man Republic Barbearia"
     },
     {
-      "image": "barber-slideshow-16.jpg",
+      "image": "hero-barbearia.jpg",
       "eyebrow": "Tempo para ti.",
       "accent": "Cuidado no detalhe.",
       "title": "SEM PRESSA",
       "side": "left",
-      "alt": "Fotografia ilustrativa de cuidados masculinos"
+      "alt": "Detalhe do trabalho na Man Republic Barbearia"
     },
     {
-      "image": "barber-slideshow-91.jpg",
+      "image": "hero-detalhe.jpg",
       "eyebrow": "Um novo corte.",
       "accent": "A mesma atitude.",
       "title": "O TEU ESTILO",
       "side": "left",
-      "alt": "Fotografia ilustrativa de estilo masculino"
+      "alt": "Fotografia ilustrativa de cuidado profissional do cabelo"
     }
   ],
   "controls": {
@@ -81,7 +81,7 @@
     "gallery": "Ampliar fotografia",
     "rail": "Pausar movimento dos serviços"
   },
-  "heroNote": "Fotografias de inspiração. Trabalhos reais na galeria abaixo.",
+  "heroNote": "Abertura com imagens da Man Republic e fotografias ilustrativas. Trabalhos reais na galeria.",
   "galleryTitle": "ESTILO MAN REPUBLIC",
   "galleryNote": "Cortes e atendimento publicados no nosso Instagram.",
   "gallery": [
@@ -231,7 +231,7 @@
   "hoursTitle": "HORÁRIOS",
   "social": "Segue os nossos trabalhos",
   "credit": "Man Republic Barbearia · Braga",
-  "previewNote": "Prévia de apresentação · fotografias ilustrativas na abertura e na faixa de destaque.",
+  "previewNote": "Prévia de apresentação · a abertura combina imagens reais e fotografias ilustrativas.",
   "metaTitle": "Man Republic Barbearia | Corte e barba em Braga",
   "metaDescription": "Corte de cabelo, barba e cuidado masculino no centro de Braga. Conhece a Man Republic Barbearia e marca a tua visita pelo WhatsApp."
 }
